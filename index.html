@@ -10,7 +10,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="South Bridge">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="theme-color" content="#0b0d0c">
+<meta name="theme-color" content="#0c0c0c">
 <title>South Bridge Motors — Cars for sale in Namibia</title>
 <meta name="description" content="Used diesel cars for sale in Namibia. One total price in Namibian dollars, duty and VAT included, paid in three stages: 55% to confirm your order, 25% when shipped, 20% on arrival. Delivery to Walvis Bay and Windhoek in 6–8 weeks.">
 <meta property="og:type" content="website">
@@ -24,8 +24,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#000000; --surface:#101312; --surface2:#050606; --ink:#f4f6f5; --muted:#b9c3bd;
-  --line:#262c29; --accent:#3ecf8e; --accent-hover:#5ce0a3; --accent-tint:#0d2419;
+  --bg:#000000; --surface:#121212; --surface2:#060606; --ink:#f5f5f5; --muted:#bdbdbd;
+  --line:#2a2a2a; --accent:#ffffff; --accent-hover:#d9d9d9; --accent-tint:#1a1a1a;
   --shadow:0 14px 36px rgba(0,0,0,.55); --radius:18px; color-scheme:dark;
 }
 *{box-sizing:border-box} html{scroll-behavior:smooth}
@@ -41,10 +41,10 @@ p{margin:0} .muted{color:var(--muted)} .mono{font-family:Manrope,system-ui,sans-
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:48px;padding:.75rem 1.25rem;border-radius:999px;
  border:2px solid transparent;font-weight:700;text-decoration:none;transition:transform .15s,background .15s,color .15s,border-color .15s}
 .btn:hover{transform:translateY(-1px)}
-.btn-accent{background:var(--accent);color:#03130b} .btn-accent:hover{background:var(--accent-hover)}
-.btn-dark{background:#fff;color:#111} .btn-dark:hover{background:var(--accent);color:#03130b}
+.btn-accent{background:var(--accent);color:#000000} .btn-accent:hover{background:var(--accent-hover)}
+.btn-dark{background:#fff;color:#111} .btn-dark:hover{background:var(--accent);color:#000000}
 .btn-ghost{background:var(--surface);border-color:var(--line);color:var(--ink)} .btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
-.btn-light{background:#fff;border-color:#fff;color:#0a3d2d} .btn-light:hover{border-color:var(--accent)}
+.btn-light{background:#fff;border-color:#fff;color:#111111} .btn-light:hover{border-color:var(--accent)}
 :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 
 /* dark car-lot hero (reference style, 25 Dec 2026) */
@@ -56,7 +56,7 @@ p{margin:0} .muted{color:var(--muted)} .mono{font-family:Manrope,system-ui,sans-
 .lot-hero-shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,.38) 0%,rgba(0,0,0,.28) 34%,rgba(0,0,0,.62) 68%,#000 100%)}
 .lot-hero-in{display:flex;flex-direction:column;padding-top:1.1rem;padding-bottom:9rem}
 .lot-nav{position:sticky;top:12px;z-index:60;display:flex;align-items:center;gap:.4rem;
- background:rgba(12,14,13,.84);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.14);
+ background:rgba(13,13,13,.84);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.14);
  border-radius:18px;padding:.55rem .7rem .55rem 1rem;box-shadow:0 18px 40px rgba(0,0,0,.45)}
 .lot-brand{display:flex;align-items:center;gap:.55rem;text-decoration:none;color:#fff;font-weight:600;
  font-size:.98rem;letter-spacing:.01em;white-space:nowrap;margin-right:auto;min-height:44px}
@@ -65,7 +65,7 @@ p{margin:0} .muted{color:var(--muted)} .mono{font-family:Manrope,system-ui,sans-
  border:0;border-radius:12px;background:transparent;color:#fff;text-decoration:none}
 .lot-icon:hover{background:rgba(255,255,255,.12)}
 .lot-icon svg{width:22px;height:22px}
-.lot-menu{margin-top:.6rem;background:rgba(12,14,13,.92);backdrop-filter:blur(12px);
+.lot-menu{margin-top:.6rem;background:rgba(13,13,13,.92);backdrop-filter:blur(12px);
  border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:.5rem;box-shadow:0 18px 40px rgba(0,0,0,.45)}
 .lot-menu a{display:flex;align-items:center;min-height:48px;padding:.6rem .9rem;border-radius:12px;
  color:#fff;text-decoration:none;font-weight:600}
@@ -73,7 +73,7 @@ p{margin:0} .muted{color:var(--muted)} .mono{font-family:Manrope,system-ui,sans-
 .lot-hero-copy{margin-top:auto;max-width:36rem}
 .lot-browse{display:inline-flex;align-items:center;justify-content:center;min-height:48px;background:#fff;color:#111;
  text-decoration:none;font-weight:700;font-size:.84rem;letter-spacing:.14em;text-transform:uppercase;padding:.85rem 1.25rem}
-.lot-browse:hover{background:#e9efec}
+.lot-browse:hover{background:#ececec}
 .lot-hero-copy p{margin-top:1.4rem;font-size:1rem;line-height:1.55;color:rgba(255,255,255,.96);text-shadow:0 2px 14px rgba(0,0,0,.7)}
 @media(max-width:520px){.lot-brand{font-size:.9rem}}
 .page-hero{position:relative;background:#000;color:#fff;overflow:hidden;isolation:isolate}
@@ -127,9 +127,9 @@ section[id]{scroll-margin-top:74px}
 .car-gallery{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .car-gallery::-webkit-scrollbar{display:none}
 .car-gallery img{flex:0 0 100%;scroll-snap-align:start}
-.gal-btn{position:absolute;top:50%;transform:translateY(-50%);width:38px;height:38px;border-radius:999px;border:1px solid rgba(255,255,255,.7);background:rgba(18,32,26,.55);color:#fff;font-size:1.25rem;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
+.gal-btn{position:absolute;top:50%;transform:translateY(-50%);width:38px;height:38px;border-radius:999px;border:1px solid rgba(255,255,255,.7);background:rgba(24,24,24,.55);color:#fff;font-size:1.25rem;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
 .gal-prev{left:10px}.gal-next{right:10px}
-.gal-count{position:absolute;right:10px;bottom:10px;background:rgba(18,32,26,.65);color:#fff;border-radius:999px;padding:.15rem .6rem;font-size:.8rem;font-weight:700}
+.gal-count{position:absolute;right:10px;bottom:10px;background:rgba(24,24,24,.65);color:#fff;border-radius:999px;padding:.15rem .6rem;font-size:.8rem;font-weight:700}
 .gal-dots{position:absolute;left:0;right:0;bottom:12px;display:flex;gap:5px;justify-content:center;pointer-events:none}
 .gal-dots span{width:7px;height:7px;border-radius:999px;background:rgba(255,255,255,.55)}
 .gal-dots span.on{background:#fff}
@@ -159,7 +159,7 @@ section[id]{scroll-margin-top:74px}
 .deposit-callout strong{color:var(--accent)}
 .hero-photo{position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow)}
 .hero-photo img{width:100%;height:500px;object-fit:cover}
-.route-card{position:absolute;left:14px;right:14px;bottom:14px;background:rgba(10,12,11,.92);color:var(--ink);border:1px solid var(--line);border-radius:16px;padding:1rem 1.1rem;backdrop-filter:blur(8px)}
+.route-card{position:absolute;left:14px;right:14px;bottom:14px;background:rgba(11,11,11,.92);color:var(--ink);border:1px solid var(--line);border-radius:16px;padding:1rem 1.1rem;backdrop-filter:blur(8px)}
 .route{display:flex;align-items:center;gap:.5rem;font-weight:700;flex-wrap:wrap}
 .route .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);flex:0 0 10px}
 .route .leg{flex:1;min-width:28px;border-top:3px dashed var(--line)}
@@ -183,7 +183,7 @@ section[id]{scroll-margin-top:74px}
 @media(max-width:700px){.buy-steps{grid-template-columns:1fr}}
 .stages{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
 .stage{background:var(--surface2);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;position:relative}
-.stage-num{width:46px;height:46px;border-radius:50%;background:var(--accent);color:#03130b;display:grid;place-items:center;
+.stage-num{width:46px;height:46px;border-radius:50%;background:var(--accent);color:#000000;display:grid;place-items:center;
  font-family:Manrope,system-ui,sans-serif;font-size:1.5rem;font-weight:700;margin-bottom:1rem}
 .stage .when{font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.08em;font-size:.8rem}
 .stage .pct{font-family:Manrope,system-ui,sans-serif;font-size:2.6rem;font-weight:700;line-height:1.05;color:var(--accent)}
@@ -207,7 +207,7 @@ section[id]{scroll-margin-top:74px}
 @media(max-width:980px){.protect-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:620px){.protect-grid{grid-template-columns:1fr}}
 .protect-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem}
-.protect-card .p-num{width:40px;height:40px;border-radius:50%;background:var(--accent);color:#03130b;
+.protect-card .p-num{width:40px;height:40px;border-radius:50%;background:var(--accent);color:#000000;
  display:grid;place-items:center;font-family:Manrope,system-ui,sans-serif;font-size:1.35rem;font-weight:700;margin-bottom:.9rem}
 .protect-card h3{margin-bottom:.45rem}
 .protect-card p{color:var(--muted)}
@@ -241,7 +241,7 @@ select,.text-in{width:100%;min-height:50px;border:1.5px solid var(--line);border
 @media(max-width:560px){.num{width:140px;flex-basis:140px}}
 .preset-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.9rem}
 .preset{min-height:44px;padding:.55rem .95rem;border-radius:999px;border:1.5px solid var(--line);background:var(--surface);color:inherit;font-weight:600}
-.preset:hover,.preset[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#03130b}
+.preset:hover,.preset[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#000000}
 .result{position:sticky;top:84px;background:var(--accent-tint);color:var(--ink);border:1px solid var(--line);border-radius:24px;padding:1.6rem;box-shadow:var(--shadow)}
 @media(max-width:940px){.result{position:static}}
 .result h3{color:var(--accent)}
