@@ -304,7 +304,7 @@ footer a{color:var(--accent)}
       </a>
     </header>
     <nav class="lot-menu" id="lotMenu" aria-label="Main" hidden>
-      <a href="index.html">Cars for Sale</a><a href="how-to-buy.html">How to Buy</a><a href="payment.html">Payment</a><a href="buyer-protection.html">Buyer Protection</a><a href="shipping.html">Shipping &amp; Delivery</a><a href="faqs.html" aria-current="page">FAQs</a>
+      <a href="index.html">Cars for Sale</a><a href="how-to-buy.html">How to Buy</a><a href="payment.html">Payment</a><a href="buyer-protection.html">Buyer Protection</a><a href="shipping.html">Shipping &amp; Delivery</a><a href="faqs.html">FAQs</a>
     </nav>
     <div class="lot-hero-copy">
       <h1>Your Account</h1>
@@ -315,26 +315,45 @@ footer a{color:var(--accent)}
 <main>
 <section id="account">
   <div class="wrap" style="max-width:560px">
-    <div class="preset-row" role="tablist" aria-label="Account" style="margin:0 0 1.2rem">
-      <button class="preset" id="tabCreate" type="button" aria-pressed="true">Create account</button>
-      <button class="preset" id="tabLogin" type="button" aria-pressed="false">Log in</button>
+    <div id="authForms">
+      <div class="preset-row" role="tablist" aria-label="Account" style="margin:0 0 1.2rem">
+        <button class="preset" id="tabCreate" type="button" aria-pressed="true">Create account</button>
+        <button class="preset" id="tabLogin" type="button" aria-pressed="false">Log in</button>
+      </div>
+      <form id="createForm" class="contact-card" style="display:block;margin:0">
+        <h3 style="margin-bottom:1rem">Create your account</h3>
+        <div class="field"><label for="aName">Full name</label><input class="text-in" id="aName" name="name" type="text" autocomplete="name" required></div>
+        <div class="field"><label for="aEmail">Email</label><input class="text-in" id="aEmail" name="email" type="email" autocomplete="email" required></div>
+        <div class="field"><label for="aPass">Password</label><input class="text-in" id="aPass" name="password" type="password" autocomplete="new-password" minlength="8" required><p class="hint">At least 8 characters.</p></div>
+        <button class="btn btn-accent" id="createBtn" type="submit" style="width:100%">Create account</button>
+        <p class="muted" id="createMsg" aria-live="polite" style="margin-top:1rem"></p>
+      </form>
+      <form id="loginForm" class="contact-card" style="display:none;margin:0">
+        <h3 style="margin-bottom:1rem">Log in</h3>
+        <div class="field"><label for="lEmail">Email</label><input class="text-in" id="lEmail" name="email" type="email" autocomplete="email" required></div>
+        <div class="field"><label for="lPass">Password</label><input class="text-in" id="lPass" name="password" type="password" autocomplete="current-password" required></div>
+        <button class="btn btn-accent" id="loginBtn" type="submit" style="width:100%">Log in</button>
+        <p style="margin-top:1rem"><button type="button" id="forgotBtn" style="background:none;border:0;padding:0;color:var(--accent);font-weight:700;text-decoration:underline">Forgot password?</button></p>
+        <p class="muted" id="loginMsg" aria-live="polite" style="margin-top:1rem"></p>
+      </form>
+      <form id="resetForm" class="contact-card" style="display:none;margin:0">
+        <h3 style="margin-bottom:1rem">Set a new password</h3>
+        <div class="field"><label for="rPass">New password</label><input class="text-in" id="rPass" name="password" type="password" autocomplete="new-password" minlength="8" required><p class="hint">At least 8 characters.</p></div>
+        <button class="btn btn-accent" id="resetBtn" type="submit" style="width:100%">Save new password</button>
+        <p class="muted" id="resetMsg" aria-live="polite" style="margin-top:1rem"></p>
+      </form>
     </div>
-    <form id="createForm" class="contact-card" style="display:block;margin:0">
-      <h3 style="margin-bottom:1rem">Create your account</h3>
-      <div class="field"><label for="aName">Full name</label><input class="text-in" id="aName" name="name" type="text" autocomplete="name" required></div>
-      <div class="field"><label for="aEmail">Email</label><input class="text-in" id="aEmail" name="email" type="email" autocomplete="email" required></div>
-      <div class="field"><label for="aPass">Password</label><input class="text-in" id="aPass" name="password" type="password" autocomplete="new-password" minlength="8" required><p class="hint">At least 8 characters.</p></div>
-      <button class="btn btn-accent" type="submit" style="width:100%">Create account</button>
-      <p class="muted" id="createMsg" aria-live="polite" style="margin-top:1rem"></p>
-    </form>
-    <form id="loginForm" class="contact-card" style="display:none;margin:0">
-      <h3 style="margin-bottom:1rem">Log in</h3>
-      <div class="field"><label for="lEmail">Email</label><input class="text-in" id="lEmail" name="email" type="email" autocomplete="email" required></div>
-      <div class="field"><label for="lPass">Password</label><input class="text-in" id="lPass" name="password" type="password" autocomplete="current-password" required></div>
-      <button class="btn btn-accent" type="submit" style="width:100%">Log in</button>
-      <p class="muted" id="loginMsg" aria-live="polite" style="margin-top:1rem"></p>
-    </form>
-    <p class="note"><b>Accounts are opening soon.</b> We are connecting secure sign-in now. Until then, message us on WhatsApp (+264 81 292 8024) to reserve a car — no account needed.</p>
+    <div id="loggedIn" class="contact-card" style="display:none;margin:0">
+      <h3 id="greeting" style="margin-bottom:.6rem">Welcome</h3>
+      <p class="muted" id="accountEmail"></p>
+      <p style="margin-top:1rem">Saved cars and order tracking are coming to your account soon. For now, message us on WhatsApp (+264 81 292 8024) to reserve a car or check on your order.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.2rem">
+        <a class="btn btn-accent" href="index.html#cars-for-sale">Browse cars</a>
+        <button class="btn btn-ghost" id="signOutBtn" type="button">Sign out</button>
+      </div>
+      <p class="muted" id="signOutMsg" aria-live="polite" style="margin-top:1rem"></p>
+    </div>
+    <p class="note"><b>Your password stays private.</b> Accounts are handled by our secure sign-in provider — we never see or store your password. You can also reserve a car on WhatsApp (+264 81 292 8024) without an account.</p>
   </div>
 </section>
 </main>
@@ -564,52 +583,131 @@ if($("downloadBrief"))$("downloadBrief").addEventListener("click",function(){
 render();
 })();
 </script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
-/* Account page — design ready for Supabase Auth wiring.
-   TODO (connect later): set SUPABASE_URL / SUPABASE_ANON_KEY, load supabase-js,
-   create: supabase.auth.signUp({email,password,options:{data:{full_name:name}}})
-   login:  supabase.auth.signInWithPassword({email,password})
-   Until then forms must not pretend an account was created or store passwords. */
+/* South Bridge Motors accounts — Supabase Auth (publishable key, safe for browser use). */
 (function(){
 "use strict";
-var SUPABASE_URL="", SUPABASE_ANON_KEY="";
+var SUPABASE_URL="https://mnvjauxhujfpnmmfchdb.supabase.co";
+var SUPABASE_PUBLISHABLE_KEY="sb_publishable_lsz8sxhY4IiGoLkGag23wg_H3exr7Xz";
+var ACCOUNT_URL="https://southbridgemotors.com/account.html";
 var $=function(id){return document.getElementById(id)};
+var sb=null;
+try{ sb=window.supabase.createClient(SUPABASE_URL,SUPABASE_PUBLISHABLE_KEY); }catch(e){ sb=null; }
+
 function show(create){
   $("createForm").style.display=create?"block":"none";
   $("loginForm").style.display=create?"none":"block";
+  $("resetForm").style.display="none";
   $("tabCreate").setAttribute("aria-pressed",create?"true":"false");
   $("tabLogin").setAttribute("aria-pressed",create?"false":"true");
 }
 $("tabCreate").addEventListener("click",function(){show(true)});
 $("tabLogin").addEventListener("click",function(){show(false)});
-function soon(msg){msg.textContent="Accounts are opening soon — secure sign-in is being connected. Message us on WhatsApp (+264 81 292 8024) and we will help you reserve a car today."}
-$("createForm").addEventListener("submit",function(e){e.preventDefault();soon($("createMsg"))});
-$("loginForm").addEventListener("submit",function(e){e.preventDefault();soon($("loginMsg"))});
-})();
-</script>
-</body>
-</html>
-<script>
-/* Account page — design ready for Supabase Auth wiring.
-   TODO (connect later): set SUPABASE_URL / SUPABASE_ANON_KEY, load supabase-js,
-   create: supabase.auth.signUp({email,password,options:{data:{full_name:name}}})
-   login:  supabase.auth.signInWithPassword({email,password})
-   Until then forms must not pretend an account was created or store passwords. */
-(function(){
-"use strict";
-var SUPABASE_URL="", SUPABASE_ANON_KEY="";
-var $=function(id){return document.getElementById(id)};
-function show(create){
-  $("createForm").style.display=create?"block":"none";
-  $("loginForm").style.display=create?"none":"block";
-  $("tabCreate").setAttribute("aria-pressed",create?"true":"false");
-  $("tabLogin").setAttribute("aria-pressed",create?"false":"true");
+
+function setBusy(btn,busy,label){
+  if(!btn)return;
+  btn.disabled=busy;
+  if(label)btn.textContent=label;
 }
-$("tabCreate").addEventListener("click",function(){show(true)});
-$("tabLogin").addEventListener("click",function(){show(false)});
-function soon(msg){msg.textContent="Accounts are opening soon — secure sign-in is being connected. Message us on WhatsApp (+264 81 292 8024) and we will help you reserve a car today."}
-$("createForm").addEventListener("submit",function(e){e.preventDefault();soon($("createMsg"))});
-$("loginForm").addEventListener("submit",function(e){e.preventDefault();soon($("loginMsg"))});
+function friendlyError(err){
+  var m=(err&&err.message)?err.message:"Something went wrong. Please try again.";
+  if(/invalid login credentials/i.test(m))return "That email and password do not match an account. Check them and try again, or create an account.";
+  if(/email not confirmed/i.test(m))return "Please confirm your email first — check your inbox for the confirmation link, then log in.";
+  if(/already registered|already been registered/i.test(m))return "An account with this email already exists. Try logging in instead.";
+  if(/password/i.test(m)&&/least|short|weak/i.test(m))return "That password is too short — use at least 8 characters.";
+  if(/rate limit|too many/i.test(m))return "Too many attempts just now. Wait a minute and try again.";
+  return m;
+}
+function showLoggedIn(user){
+  var name=(user.user_metadata&&user.user_metadata.full_name)||"";
+  $("greeting").textContent=name?("Welcome, "+name):"Welcome";
+  $("accountEmail").textContent=user.email||"";
+  $("authForms").style.display="none";
+  $("loggedIn").style.display="block";
+}
+function showLoggedOut(){
+  $("loggedIn").style.display="none";
+  $("authForms").style.display="block";
+}
+if(!sb){
+  $("createMsg").textContent="Sign-in could not load just now. Check your connection and refresh, or message us on WhatsApp (+264 81 292 8024).";
+  return;
+}
+var recovery=false;
+sb.auth.onAuthStateChange(function(event,session){
+  if(event==="PASSWORD_RECOVERY"){
+    recovery=true;
+    $("loggedIn").style.display="none";
+    $("authForms").style.display="block";
+    $("createForm").style.display="none";
+    $("loginForm").style.display="none";
+    $("resetForm").style.display="block";
+    return;
+  }
+  if(session&&session.user&&!recovery)showLoggedIn(session.user);
+  else if(event==="SIGNED_OUT")showLoggedOut();
+});
+sb.auth.getSession().then(function(res){
+  var session=res&&res.data?res.data.session:null;
+  if(session&&session.user&&!recovery)showLoggedIn(session.user);
+}).catch(function(){});
+
+$("createForm").addEventListener("submit",function(e){
+  e.preventDefault();
+  var name=$("aName").value.trim(), email=$("aEmail").value.trim(), pass=$("aPass").value;
+  var btn=$("createBtn"), msg=$("createMsg");
+  setBusy(btn,true,"Creating account…"); msg.textContent="";
+  sb.auth.signUp({email:email,password:pass,options:{data:{full_name:name},emailRedirectTo:ACCOUNT_URL}}).then(function(res){
+    setBusy(btn,false,"Create account");
+    if(res.error){msg.textContent=friendlyError(res.error);return}
+    if(res.data&&res.data.session&&res.data.user){showLoggedIn(res.data.user);return}
+    msg.textContent="Account created — check your email to confirm your account, then come back here and log in.";
+    $("createForm").reset();
+  }).catch(function(err){setBusy(btn,false,"Create account");msg.textContent=friendlyError(err)});
+});
+$("loginForm").addEventListener("submit",function(e){
+  e.preventDefault();
+  var email=$("lEmail").value.trim(), pass=$("lPass").value;
+  var btn=$("loginBtn"), msg=$("loginMsg");
+  setBusy(btn,true,"Logging in…"); msg.textContent="";
+  sb.auth.signInWithPassword({email:email,password:pass}).then(function(res){
+    setBusy(btn,false,"Log in");
+    if(res.error){msg.textContent=friendlyError(res.error);return}
+    if(res.data&&res.data.user)showLoggedIn(res.data.user);
+  }).catch(function(err){setBusy(btn,false,"Log in");msg.textContent=friendlyError(err)});
+});
+$("forgotBtn").addEventListener("click",function(){
+  var email=$("lEmail").value.trim(), msg=$("loginMsg");
+  if(!email){msg.textContent="Type your email above first, then tap Forgot password.";$("lEmail").focus();return}
+  msg.textContent="Sending reset email…";
+  sb.auth.resetPasswordForEmail(email,{redirectTo:ACCOUNT_URL}).then(function(res){
+    if(res.error){msg.textContent=friendlyError(res.error);return}
+    msg.textContent="If an account exists for "+email+", a password reset link is on its way. Check your inbox.";
+  }).catch(function(err){msg.textContent=friendlyError(err)});
+});
+$("resetForm").addEventListener("submit",function(e){
+  e.preventDefault();
+  var pass=$("rPass").value, btn=$("resetBtn"), msg=$("resetMsg");
+  setBusy(btn,true,"Saving…"); msg.textContent="";
+  sb.auth.updateUser({password:pass}).then(function(res){
+    setBusy(btn,false,"Save new password");
+    if(res.error){msg.textContent=friendlyError(res.error);return}
+    recovery=false;
+    msg.textContent="Password updated.";
+    if(res.data&&res.data.user)showLoggedIn(res.data.user);
+  }).catch(function(err){setBusy(btn,false,"Save new password");msg.textContent=friendlyError(err)});
+});
+$("signOutBtn").addEventListener("click",function(){
+  var btn=$("signOutBtn");
+  setBusy(btn,true,"Signing out…");
+  sb.auth.signOut().then(function(res){
+    setBusy(btn,false,"Sign out");
+    if(res.error){$("signOutMsg").textContent=friendlyError(res.error);return}
+    showLoggedOut(); show(false);
+    $("loginMsg").textContent="You have been signed out.";
+  }).catch(function(err){setBusy(btn,false,"Sign out");$("signOutMsg").textContent=friendlyError(err)});
+});
 })();
 </script>
 </body>
