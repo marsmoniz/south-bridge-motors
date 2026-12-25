@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-25",
- "count": 53,
+ "count": 65,
  "cars": [
   {
    "id": "sb-001",
@@ -1418,6 +1418,333 @@
     "photos/car-sb-068-2.jpg",
     "photos/car-sb-068-3.jpg",
     "photos/car-sb-068-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-069",
+   "name": "2015 Ford Focus 1.5 TDCi",
+   "make": "Ford",
+   "model": "Focus",
+   "year": 2015,
+   "price_nad": 140000,
+   "stages_nad": [
+    77000,
+    35000,
+    28000
+   ],
+   "specs": [
+    "2015",
+    "Manual",
+    "Diesel",
+    "200,100 km",
+    "Service history"
+   ],
+   "photo": "photos/car-sb-069.jpg",
+   "photos": [
+    "photos/car-sb-069.jpg",
+    "photos/car-sb-069-2.jpg",
+    "photos/car-sb-069-3.jpg",
+    "photos/car-sb-069-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-070",
+   "name": "2015 Peugeot 2008 Allure 1.6 e-HDi",
+   "make": "Peugeot",
+   "model": "2008",
+   "year": 2015,
+   "price_nad": 140000,
+   "stages_nad": [
+    77000,
+    35000,
+    28000
+   ],
+   "specs": [
+    "2015",
+    "Manual",
+    "Diesel",
+    "159,500 km",
+    "2 keys"
+   ],
+   "photo": "photos/car-sb-070.jpg",
+   "photos": [
+    "photos/car-sb-070.jpg",
+    "photos/car-sb-070-2.jpg",
+    "photos/car-sb-070-3.jpg",
+    "photos/car-sb-070-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-071",
+   "name": "2016 Mazda CX-5 SE-L Nav 2.2 SKYACTIV-D",
+   "make": "Mazda",
+   "model": "CX-5",
+   "year": 2016,
+   "price_nad": 145000,
+   "stages_nad": [
+    79750,
+    36250,
+    29000
+   ],
+   "specs": [
+    "2016",
+    "Manual",
+    "Diesel",
+    "223,500 km",
+    "Service history",
+    "Sat nav"
+   ],
+   "photo": "photos/car-sb-071.jpg",
+   "photos": [
+    "photos/car-sb-071.jpg",
+    "photos/car-sb-071-2.jpg",
+    "photos/car-sb-071-3.jpg",
+    "photos/car-sb-071-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-072",
+   "name": "2015 Nissan Qashqai n-tec 1.5 dCi",
+   "make": "Nissan",
+   "model": "Qashqai",
+   "year": 2015,
+   "price_nad": 155000,
+   "stages_nad": [
+    85250,
+    38750,
+    31000
+   ],
+   "specs": [
+    "2015",
+    "Manual",
+    "Diesel",
+    "236,600 km",
+    "Service history",
+    "Sat nav",
+    "Reverse camera"
+   ],
+   "photo": "photos/car-sb-072.jpg",
+   "photos": [
+    "photos/car-sb-072.jpg",
+    "photos/car-sb-072-2.jpg",
+    "photos/car-sb-072-3.jpg",
+    "photos/car-sb-072-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-073",
+   "name": "2015 Dacia Duster Laureate 1.5 dCi",
+   "make": "Dacia",
+   "model": "Duster",
+   "year": 2015,
+   "price_nad": 155000,
+   "stages_nad": [
+    85250,
+    38750,
+    31000
+   ],
+   "specs": [
+    "2015",
+    "Manual",
+    "Diesel",
+    "144,800 km",
+    "Service history",
+    "2 keys"
+   ],
+   "photo": "photos/car-sb-073.jpg",
+   "photos": [
+    "photos/car-sb-073.jpg",
+    "photos/car-sb-073-2.jpg",
+    "photos/car-sb-073-3.jpg",
+    "photos/car-sb-073-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-074",
+   "name": "2015 Renault Captur Dynamique S MediaNav 1.5 dCi",
+   "make": "Renault",
+   "model": "Captur",
+   "year": 2015,
+   "price_nad": 160000,
+   "stages_nad": [
+    88000,
+    40000,
+    32000
+   ],
+   "specs": [
+    "2015",
+    "Manual",
+    "Diesel",
+    "199,600 km",
+    "Service history"
+   ],
+   "photo": "photos/car-sb-074.jpg",
+   "photos": [
+    "photos/car-sb-074.jpg",
+    "photos/car-sb-074-2.jpg",
+    "photos/car-sb-074-3.jpg"
+   ]
+  },
+  {
+   "id": "sb-075",
+   "name": "2015 Peugeot 2008 Active 1.6 e-HDi",
+   "make": "Peugeot",
+   "model": "2008",
+   "year": 2015,
+   "price_nad": 160000,
+   "stages_nad": [
+    88000,
+    40000,
+    32000
+   ],
+   "specs": [
+    "2015",
+    "Manual",
+    "Diesel",
+    "153,700 km",
+    "1 owner",
+    "History check clear"
+   ],
+   "photo": "photos/car-sb-075.jpg",
+   "photos": [
+    "photos/car-sb-075.jpg",
+    "photos/car-sb-075-2.jpg",
+    "photos/car-sb-075-3.jpg",
+    "photos/car-sb-075-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-076",
+   "name": "2015 Peugeot 3008 Active 1.6 BlueHDi",
+   "make": "Peugeot",
+   "model": "3008",
+   "year": 2015,
+   "price_nad": 160000,
+   "stages_nad": [
+    88000,
+    40000,
+    32000
+   ],
+   "specs": [
+    "2015",
+    "Manual",
+    "Diesel",
+    "157,700 km",
+    "Service history"
+   ],
+   "photo": "photos/car-sb-076.jpg",
+   "photos": [
+    "photos/car-sb-076.jpg",
+    "photos/car-sb-076-2.jpg",
+    "photos/car-sb-076-3.jpg"
+   ]
+  },
+  {
+   "id": "sb-077",
+   "name": "2015 Suzuki Vitara SZ-T 1.6 DDiS",
+   "make": "Suzuki",
+   "model": "Vitara",
+   "year": 2015,
+   "price_nad": 160000,
+   "stages_nad": [
+    88000,
+    40000,
+    32000
+   ],
+   "specs": [
+    "2015",
+    "Manual",
+    "Diesel",
+    "217,100 km"
+   ],
+   "photo": "photos/car-sb-077.jpg",
+   "photos": [
+    "photos/car-sb-077.jpg",
+    "photos/car-sb-077-2.jpg",
+    "photos/car-sb-077-3.jpg",
+    "photos/car-sb-077-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-078",
+   "name": "2016 Ford Focus Titanium 1.5 TDCi",
+   "make": "Ford",
+   "model": "Focus",
+   "year": 2016,
+   "price_nad": 165000,
+   "stages_nad": [
+    90750,
+    41250,
+    33000
+   ],
+   "specs": [
+    "2016",
+    "Manual",
+    "Diesel",
+    "243,400 km",
+    "Service history",
+    "2 keys"
+   ],
+   "photo": "photos/car-sb-078.jpg",
+   "photos": [
+    "photos/car-sb-078.jpg",
+    "photos/car-sb-078-2.jpg",
+    "photos/car-sb-078-3.jpg",
+    "photos/car-sb-078-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-079",
+   "name": "2015 Kia Sportage 1.7 CRDi",
+   "make": "Kia",
+   "model": "Sportage",
+   "year": 2015,
+   "price_nad": 170000,
+   "stages_nad": [
+    93500,
+    42500,
+    34000
+   ],
+   "specs": [
+    "2015",
+    "Manual",
+    "Diesel",
+    "159,800 km"
+   ],
+   "photo": "photos/car-sb-079.jpg",
+   "photos": [
+    "photos/car-sb-079.jpg",
+    "photos/car-sb-079-2.jpg",
+    "photos/car-sb-079-3.jpg",
+    "photos/car-sb-079-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-080",
+   "name": "2015 Ford Kuga Titanium 2.0 TDCi",
+   "make": "Ford",
+   "model": "Kuga",
+   "year": 2015,
+   "price_nad": 185000,
+   "stages_nad": [
+    101750,
+    46250,
+    37000
+   ],
+   "specs": [
+    "2015",
+    "Manual",
+    "Diesel",
+    "209,200 km",
+    "Service history",
+    "2 keys"
+   ],
+   "photo": "photos/car-sb-080.jpg",
+   "photos": [
+    "photos/car-sb-080.jpg",
+    "photos/car-sb-080-2.jpg",
+    "photos/car-sb-080-3.jpg",
+    "photos/car-sb-080-4.jpg"
    ]
   }
  ]
