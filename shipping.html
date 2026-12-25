@@ -12,7 +12,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="theme-color" content="#0c0c0c">
 <title>Shipping & Delivery — South Bridge Motors</title>
-<meta name="description" content="Used diesel cars for sale in Namibia. One total price in Namibian dollars, duty and VAT included, paid in three stages: 55% to confirm your order, 25% when shipped, 20% on arrival. Delivery to Walvis Bay and Windhoek in 6–8 weeks.">
+<meta name="description" content="Used diesel cars for sale in Namibia. One total price in Namibian dollars, duty and VAT included, paid in three stages: 55% to confirm your order, 25% when shipped, 20% on arrival. Delivery to Walvis Bay and Windhoek in 8–10 weeks.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="South Bridge Motors — Cars for sale in Namibia">
 <meta property="og:description" content="One fixed total price in Namibian dollars, duty and VAT included, paid 55% / 25% / 20% in stages tied to proof. Exact car approved first, signed agreement before any payment. WhatsApp +264 81 292 8024.">
@@ -341,11 +341,11 @@ input::placeholder,textarea::placeholder{color:#8a8a8a}
       </a>
     </header>
     <nav class="lot-menu" id="lotMenu" aria-label="Main" hidden>
-      <a href="index.html">Cars for Sale</a><a href="how-to-buy.html">How to Buy</a><a href="payment.html">Payment</a><a href="buyer-protection.html">Buyer Protection</a><a href="shipping.html" aria-current="page">Shipping &amp; Delivery</a><a href="faqs.html">FAQs</a>
+      <a href="index.html">Cars for Sale</a><a href="how-to-buy.html">How to Buy</a><a href="payment.html">Payment</a><a href="buyer-protection.html">Buyer Protection</a><a href="shipping.html" aria-current="page">Shipping &amp; Delivery</a><a href="faqs.html">FAQs</a><a href="orders.html">My Orders</a>
     </nav>
     <div class="lot-hero-copy">
       <h1>Shipping & Delivery</h1>
-      <p>Your car is shipped to the Port of Walvis Bay and delivered in 6–8 weeks from order confirmation.</p>
+      <p>Your car is shipped to the Port of Walvis Bay and delivered in 8–10 weeks from order confirmation.</p>
     </div>
   </div>
 </section>
@@ -356,7 +356,7 @@ input::placeholder,textarea::placeholder{color:#8a8a8a}
       <div>
         <p class="eyebrow">Shipping &amp; Delivery</p>
         <h2>Shipping and delivery to Namibia</h2>
-        <p class="muted" style="margin-top:.8rem;font-size:1.08rem">After your order is confirmed, your car is inspected, prepared and shipped to the <b style="color:var(--ink)">Port of Walvis Bay</b>. Shipping takes roughly four weeks. From confirmation of your order to handover, delivery takes <b style="color:var(--ink)">6–8 weeks</b> in total.</p>
+        <p class="muted" style="margin-top:.8rem;font-size:1.08rem">After your order is confirmed, your car is inspected, prepared and shipped to the <b style="color:var(--ink)">Port of Walvis Bay</b>. Shipping takes roughly four weeks. From confirmation of your order to handover, delivery takes <b style="color:var(--ink)">8–10 weeks</b> in total.</p>
         <ul class="checklist">
           <li><b>Documents sent to you before arrival</b> — the bill of lading, vessel name and tracking details, so you know when your car will reach Walvis Bay.</li>
           <li><b>Inspection on arrival</b> — your car is inspected at Walvis Bay before customs clearance.</li>
@@ -391,7 +391,7 @@ input::placeholder,textarea::placeholder{color:#8a8a8a}
 <footer>
   <div class="wrap">
     <p style="font-family:Manrope;font-size:1.6rem;color:var(--ink);text-transform:uppercase;font-weight:700">South Bridge Motors</p>
-    <p style="max-width:44rem;margin-top:.6rem">Used diesel cars for sale for delivery in Namibia. One total price in Namibian dollars, including shipping, customs duty, VAT, clearance and registration, paid in three stages: 55% to confirm your order, 25% when shipped and 20% on arrival. Delivery to Walvis Bay and Windhoek within 6–8 weeks.</p>
+    <p style="max-width:44rem;margin-top:.6rem">Used diesel cars for sale for delivery in Namibia. One total price in Namibian dollars, including shipping, customs duty, VAT, clearance and registration, paid in three stages: 55% to confirm your order, 25% when shipped and 20% on arrival. Delivery to Walvis Bay and Windhoek within 8–10 weeks.</p>
     <p style="margin-top:.6rem;font-size:.92rem">Photos show the model on offer. Photos and video of the exact car are sent to you for approval before any payment.</p>
     <p style="margin-top:.9rem">WhatsApp: <a href="https://wa.me/264812928024?text=Hello%20South%20Bridge%20Motors%2C%20I%27m%20interested%20in%20a%20car%20for%20sale." target="_blank" rel="noopener" style="font-weight:700">+264 81 292 8024</a></p>
   </div>
@@ -482,7 +482,7 @@ if($("copyQuote"))$("copyQuote").addEventListener("click",function(){
     "  Stage 1 (55%, to confirm your order): "+fmtN(st[0]),
     "  Stage 2 (25%, when shipped): "+fmtN(st[1]),
     "  Stage 3 (20%, on arrival in Namibia): "+fmtN(st[2]),
-    "Total price includes shipping, customs duty, VAT, clearance and registration. Delivery to Walvis Bay or Windhoek in 6–8 weeks."
+    "Total price includes shipping, customs duty, VAT, clearance and registration. Delivery to Walvis Bay or Windhoek in 8–10 weeks."
   ].join("\n");
   copyText(text,$("copyMsg"),"Payments copied — paste them into a message to South Bridge Motors.");
 });
@@ -513,7 +513,7 @@ function carCard(car){
     +'<div class="pay-stage"><div><b>Stage 2 · 25%</b><span>When the car is shipped</span></div><div class="amt">'+fmtN(st[1])+'</div></div>'
     +'<div class="pay-stage"><div><b>Stage 3 · 20%</b><span>On arrival in Namibia</span></div><div class="amt">'+fmtN(st[2])+'</div></div>'
     +'</div>'
-    +'<p class="delivery"><span aria-hidden="true">✓</span><span>Delivery to Walvis Bay or Windhoek in 6–8 weeks, cleared and registered.</span></p>'
+    +'<p class="delivery"><span aria-hidden="true">✓</span><span>Delivery to Walvis Bay or Windhoek in 8–10 weeks, cleared and registered.</span></p>'
     +'<div class="car-actions">'
     +'<a class="btn btn-dark" href="https://wa.me/264812928024?text='+encodeURIComponent(wa)+'" target="_blank" rel="noopener">Reserve on WhatsApp</a>'
     +'<button type="button" class="btn btn-ghost" data-reserve data-name="'+esc(car.name)+'" data-price="'+car.price_nad+'">Enquiry form</button>'
