@@ -1,0 +1,1424 @@
+{
+ "updated": "2026-12-25",
+ "count": 53,
+ "cars": [
+  {
+   "id": "sb-001",
+   "name": "2015 Peugeot 3008 1.6 HDi",
+   "make": "Peugeot",
+   "model": "3008",
+   "year": 2015,
+   "price_nad": 120000,
+   "stages_nad": [
+    66000,
+    30000,
+    24000
+   ],
+   "specs": [
+    "2015",
+    "Manual",
+    "Diesel",
+    "238,500 km",
+    "Service history",
+    "2 keys"
+   ],
+   "photo": "photos/car-sb-001.jpg",
+   "photos": [
+    "photos/car-sb-001.jpg",
+    "photos/car-sb-001-2.jpg",
+    "photos/car-sb-001-3.jpg",
+    "photos/car-sb-001-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-003",
+   "name": "2015 Peugeot 2008 Active 1.6 HDi",
+   "make": "Peugeot",
+   "model": "2008",
+   "year": 2015,
+   "price_nad": 125000,
+   "stages_nad": [
+    68750,
+    31250,
+    25000
+   ],
+   "specs": [
+    "2015",
+    "Manual",
+    "Diesel",
+    "206,000 km",
+    "Service history",
+    "2 keys"
+   ],
+   "photo": "photos/car-sb-003.jpg",
+   "photos": [
+    "photos/car-sb-003.jpg",
+    "photos/car-sb-003-2.jpg",
+    "photos/car-sb-003-3.jpg",
+    "photos/car-sb-003-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-004",
+   "name": "2015 Vauxhall Astra 1.6 CDTi hatch",
+   "make": "Vauxhall",
+   "model": "Astra",
+   "year": 2015,
+   "price_nad": 130000,
+   "stages_nad": [
+    71500,
+    32500,
+    26000
+   ],
+   "specs": [
+    "2015",
+    "Manual",
+    "Diesel",
+    "156,100 km"
+   ],
+   "photo": "photos/car-sb-004.jpg",
+   "photos": [
+    "photos/car-sb-004.jpg",
+    "photos/car-sb-004-2.jpg",
+    "photos/car-sb-004-3.jpg",
+    "photos/car-sb-004-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-007",
+   "name": "2015 Ford Kuga Titanium 2.0 TDCi 150",
+   "make": "Ford",
+   "model": "Kuga",
+   "year": 2015,
+   "price_nad": 140000,
+   "stages_nad": [
+    77000,
+    35000,
+    28000
+   ],
+   "specs": [
+    "2015",
+    "Manual",
+    "Diesel",
+    "2 keys"
+   ],
+   "photo": "photos/car-sb-007.jpg",
+   "photos": [
+    "photos/car-sb-007.jpg",
+    "photos/car-sb-007-2.jpg",
+    "photos/car-sb-007-3.jpg",
+    "photos/car-sb-007-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-008",
+   "name": "2016 Nissan X-Trail Tekna 1.6 dCi",
+   "make": "Nissan",
+   "model": "X-Trail",
+   "year": 2016,
+   "price_nad": 140000,
+   "stages_nad": [
+    77000,
+    35000,
+    28000
+   ],
+   "specs": [
+    "2016",
+    "Manual",
+    "Diesel",
+    "2 keys"
+   ],
+   "photo": "photos/car-sb-008.jpg",
+   "photos": [
+    "photos/car-sb-008.jpg",
+    "photos/car-sb-008-2.jpg",
+    "photos/car-sb-008-3.jpg",
+    "photos/car-sb-008-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-011",
+   "name": "2016 Vauxhall Astra Tourer 1.6 CDTi Design estate",
+   "make": "Vauxhall",
+   "model": "Astra",
+   "year": 2016,
+   "price_nad": 145000,
+   "stages_nad": [
+    79750,
+    36250,
+    29000
+   ],
+   "specs": [
+    "2016",
+    "Manual",
+    "Diesel",
+    "223,300 km",
+    "Service history"
+   ],
+   "photo": "photos/car-sb-011.jpg",
+   "photos": [
+    "photos/car-sb-011.jpg",
+    "photos/car-sb-011-2.jpg",
+    "photos/car-sb-011-3.jpg",
+    "photos/car-sb-011-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-013",
+   "name": "2016 Vauxhall Mokka 1.6 CDTi SRi",
+   "make": "Vauxhall",
+   "model": "Mokka",
+   "year": 2016,
+   "price_nad": 145000,
+   "stages_nad": [
+    79750,
+    36250,
+    29000
+   ],
+   "specs": [
+    "2016",
+    "Manual",
+    "Diesel",
+    "151,300 km",
+    "Service history",
+    "2 keys"
+   ],
+   "photo": "photos/car-sb-013.jpg",
+   "photos": [
+    "photos/car-sb-013.jpg",
+    "photos/car-sb-013-2.jpg",
+    "photos/car-sb-013-3.jpg",
+    "photos/car-sb-013-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-016",
+   "name": "2015 Volkswagen Golf Match 1.6 TDI BlueMotion Tech hatch",
+   "make": "Volkswagen",
+   "model": "Golf",
+   "year": 2015,
+   "price_nad": 150000,
+   "stages_nad": [
+    82500,
+    37500,
+    30000
+   ],
+   "specs": [
+    "2015",
+    "Manual",
+    "Diesel",
+    "276,800 km",
+    "2 keys"
+   ],
+   "photo": "photos/car-sb-016.jpg",
+   "photos": [
+    "photos/car-sb-016.jpg",
+    "photos/car-sb-016-2.jpg",
+    "photos/car-sb-016-3.jpg",
+    "photos/car-sb-016-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-017",
+   "name": "2015 Ford Focus 1.5 TDCi Zetec hatch",
+   "make": "Ford",
+   "model": "Focus",
+   "year": 2015,
+   "price_nad": 150000,
+   "stages_nad": [
+    82500,
+    37500,
+    30000
+   ],
+   "specs": [
+    "2015",
+    "Manual",
+    "Diesel",
+    "219,900 km",
+    "Service history",
+    "2 keys"
+   ],
+   "photo": "photos/car-sb-017.jpg",
+   "photos": [
+    "photos/car-sb-017.jpg",
+    "photos/car-sb-017-2.jpg",
+    "photos/car-sb-017-3.jpg",
+    "photos/car-sb-017-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-018",
+   "name": "2018 Vauxhall Astra 1.6 CDTi Eco Tech Sports Tourer estate",
+   "make": "Vauxhall",
+   "model": "Astra",
+   "year": 2018,
+   "price_nad": 150000,
+   "stages_nad": [
+    82500,
+    37500,
+    30000
+   ],
+   "specs": [
+    "2018",
+    "Manual",
+    "Diesel",
+    "Service history"
+   ],
+   "photo": "photos/car-sb-018.jpg",
+   "photos": [
+    "photos/car-sb-018.jpg",
+    "photos/car-sb-018-2.jpg",
+    "photos/car-sb-018-3.jpg",
+    "photos/car-sb-018-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-019",
+   "name": "2015 Skoda Octavia Elegance 1.6 TDI estate",
+   "make": "Skoda",
+   "model": "Octavia",
+   "year": 2015,
+   "price_nad": 150000,
+   "stages_nad": [
+    82500,
+    37500,
+    30000
+   ],
+   "specs": [
+    "2015",
+    "Manual",
+    "Diesel",
+    "300,000 km",
+    "Service history",
+    "2 keys"
+   ],
+   "photo": "photos/car-sb-019.jpg",
+   "photos": [
+    "photos/car-sb-019.jpg",
+    "photos/car-sb-019-2.jpg",
+    "photos/car-sb-019-3.jpg",
+    "photos/car-sb-019-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-020",
+   "name": "2015 Vauxhall Corsa 1.3 CDTi ecoFlex Excite",
+   "make": "Vauxhall",
+   "model": "Corsa",
+   "year": 2015,
+   "price_nad": 150000,
+   "stages_nad": [
+    82500,
+    37500,
+    30000
+   ],
+   "specs": [
+    "2015",
+    "Manual",
+    "Diesel",
+    "165,400 km",
+    "Service history"
+   ],
+   "photo": "photos/car-sb-020.jpg",
+   "photos": [
+    "photos/car-sb-020.jpg"
+   ]
+  },
+  {
+   "id": "sb-021",
+   "name": "2015 Peugeot 308 1.6 HDi Active 5dr",
+   "make": "Peugeot",
+   "model": "308",
+   "year": 2015,
+   "price_nad": 150000,
+   "stages_nad": [
+    82500,
+    37500,
+    30000
+   ],
+   "specs": [
+    "2015",
+    "Manual",
+    "Diesel",
+    "Service history",
+    "2 keys"
+   ],
+   "photo": "photos/car-sb-021.jpg",
+   "photos": [
+    "photos/car-sb-021.jpg",
+    "photos/car-sb-021-2.jpg",
+    "photos/car-sb-021-3.jpg",
+    "photos/car-sb-021-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-022",
+   "name": "2015 Kia Ceed 1.4 CRDi Estate",
+   "make": "Kia",
+   "model": "Ceed",
+   "year": 2015,
+   "price_nad": 150000,
+   "stages_nad": [
+    82500,
+    37500,
+    30000
+   ],
+   "specs": [
+    "2015",
+    "Manual",
+    "Diesel",
+    "136,800 km",
+    "Service history"
+   ],
+   "photo": "photos/car-sb-022.jpg",
+   "photos": [
+    "photos/car-sb-022.jpg",
+    "photos/car-sb-022-2.jpg",
+    "photos/car-sb-022-3.jpg",
+    "photos/car-sb-022-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-023",
+   "name": "2017 Ford Focus 1.5 TDCi Zetec hatch",
+   "make": "Ford",
+   "model": "Focus",
+   "year": 2017,
+   "price_nad": 155000,
+   "stages_nad": [
+    85250,
+    38750,
+    31000
+   ],
+   "specs": [
+    "2017",
+    "Manual",
+    "Diesel",
+    "212,400 km"
+   ],
+   "photo": "photos/car-sb-023.jpg",
+   "photos": [
+    "photos/car-sb-023.jpg",
+    "photos/car-sb-023-2.jpg",
+    "photos/car-sb-023-3.jpg",
+    "photos/car-sb-023-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-024",
+   "name": "2016 Vauxhall Corsa Design ecoFLEX diesel",
+   "make": "Vauxhall",
+   "model": "Corsa",
+   "year": 2016,
+   "price_nad": 155000,
+   "stages_nad": [
+    85250,
+    38750,
+    31000
+   ],
+   "specs": [
+    "2016",
+    "Manual",
+    "Diesel",
+    "102,200 km",
+    "Service history"
+   ],
+   "photo": "photos/car-sb-024.jpg",
+   "photos": [
+    "photos/car-sb-024.jpg",
+    "photos/car-sb-024-2.jpg",
+    "photos/car-sb-024-3.jpg",
+    "photos/car-sb-024-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-025",
+   "name": "2016 Skoda Fabia SE 1.4 TDI estate",
+   "make": "Skoda",
+   "model": "Fabia",
+   "year": 2016,
+   "price_nad": 155000,
+   "stages_nad": [
+    85250,
+    38750,
+    31000
+   ],
+   "specs": [
+    "2016",
+    "Manual",
+    "Diesel",
+    "Service history"
+   ],
+   "photo": "photos/car-sb-025.jpg",
+   "photos": [
+    "photos/car-sb-025.jpg",
+    "photos/car-sb-025-2.jpg",
+    "photos/car-sb-025-3.jpg",
+    "photos/car-sb-025-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-026",
+   "name": "2016 Renault Megane 1.5 dCi facelift",
+   "make": "Renault",
+   "model": "Megane",
+   "year": 2016,
+   "price_nad": 155000,
+   "stages_nad": [
+    85250,
+    38750,
+    31000
+   ],
+   "specs": [
+    "2016",
+    "Manual",
+    "Diesel",
+    "129,700 km",
+    "Service history",
+    "2 keys"
+   ],
+   "photo": "photos/car-sb-026.jpg",
+   "photos": [
+    "photos/car-sb-026.jpg",
+    "photos/car-sb-026-2.jpg",
+    "photos/car-sb-026-3.jpg",
+    "photos/car-sb-026-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-027",
+   "name": "2016 Vauxhall Mokka X 1.6 CDTi Active",
+   "make": "Vauxhall",
+   "model": "Mokka X",
+   "year": 2016,
+   "price_nad": 155000,
+   "stages_nad": [
+    85250,
+    38750,
+    31000
+   ],
+   "specs": [
+    "2016",
+    "Manual",
+    "Diesel",
+    "164,200 km",
+    "Service history",
+    "2 keys"
+   ],
+   "photo": "photos/car-sb-027.jpg",
+   "photos": [
+    "photos/car-sb-027.jpg",
+    "photos/car-sb-027-2.jpg",
+    "photos/car-sb-027-3.jpg",
+    "photos/car-sb-027-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-028",
+   "name": "2015 Ford Kuga Titanium 2.0 TDCi 150",
+   "make": "Ford",
+   "model": "Kuga",
+   "year": 2015,
+   "price_nad": 160000,
+   "stages_nad": [
+    88000,
+    40000,
+    32000
+   ],
+   "specs": [
+    "2015",
+    "Manual",
+    "Diesel",
+    "Service history",
+    "2 keys"
+   ],
+   "photo": "photos/car-sb-028.jpg",
+   "photos": [
+    "photos/car-sb-028.jpg",
+    "photos/car-sb-028-2.jpg",
+    "photos/car-sb-028-3.jpg",
+    "photos/car-sb-028-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-029",
+   "name": "2015 Renault Megane Coupe Dynamique Nav 1.5 dCi",
+   "make": "Renault",
+   "model": "Megane",
+   "year": 2015,
+   "price_nad": 160000,
+   "stages_nad": [
+    88000,
+    40000,
+    32000
+   ],
+   "specs": [
+    "2015",
+    "Manual",
+    "Diesel",
+    "114,300 km",
+    "Service history"
+   ],
+   "photo": "photos/car-sb-029.jpg",
+   "photos": [
+    "photos/car-sb-029.jpg",
+    "photos/car-sb-029-2.jpg",
+    "photos/car-sb-029-3.jpg",
+    "photos/car-sb-029-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-030",
+   "name": "2016 Ford Fiesta 1.5 TDCi 5dr",
+   "make": "Ford",
+   "model": "Fiesta",
+   "year": 2016,
+   "price_nad": 165000,
+   "stages_nad": [
+    90750,
+    41250,
+    33000
+   ],
+   "specs": [
+    "2016",
+    "Manual",
+    "Diesel",
+    "177,000 km",
+    "Service history",
+    "2 keys"
+   ],
+   "photo": "photos/car-sb-030.jpg",
+   "photos": [
+    "photos/car-sb-030.jpg",
+    "photos/car-sb-030-2.jpg",
+    "photos/car-sb-030-3.jpg",
+    "photos/car-sb-030-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-031",
+   "name": "2017 Renault Clio Dynamique Nav dCi",
+   "make": "Renault",
+   "model": "Clio",
+   "year": 2017,
+   "price_nad": 165000,
+   "stages_nad": [
+    90750,
+    41250,
+    33000
+   ],
+   "specs": [
+    "2017",
+    "Manual",
+    "Diesel",
+    "135,200 km",
+    "Service history"
+   ],
+   "photo": "photos/car-sb-031.jpg",
+   "photos": [
+    "photos/car-sb-031.jpg",
+    "photos/car-sb-031-2.jpg",
+    "photos/car-sb-031-3.jpg",
+    "photos/car-sb-031-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-032",
+   "name": "2018 Vauxhall Zafira 2.0 CDTi SRi 7-seater",
+   "make": "Vauxhall",
+   "model": "Zafira",
+   "year": 2018,
+   "price_nad": 165000,
+   "stages_nad": [
+    90750,
+    41250,
+    33000
+   ],
+   "specs": [
+    "2018",
+    "Manual",
+    "Diesel",
+    "183,500 km",
+    "Service history"
+   ],
+   "photo": "photos/car-sb-032.jpg",
+   "photos": [
+    "photos/car-sb-032.jpg",
+    "photos/car-sb-032-2.jpg",
+    "photos/car-sb-032-3.jpg",
+    "photos/car-sb-032-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-033",
+   "name": "2015 Nissan Qashqai 1.5 dCi, trim not stated",
+   "make": "Nissan",
+   "model": "Qashqai",
+   "year": 2015,
+   "price_nad": 170000,
+   "stages_nad": [
+    93500,
+    42500,
+    34000
+   ],
+   "specs": [
+    "2015",
+    "Manual",
+    "Diesel"
+   ],
+   "photo": "photos/car-sb-033.jpg",
+   "photos": [
+    "photos/car-sb-033.jpg",
+    "photos/car-sb-033-2.jpg",
+    "photos/car-sb-033-3.jpg",
+    "photos/car-sb-033-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-034",
+   "name": "2015 Peugeot 208 Active HDi 70",
+   "make": "Peugeot",
+   "model": "208",
+   "year": 2015,
+   "price_nad": 170000,
+   "stages_nad": [
+    93500,
+    42500,
+    34000
+   ],
+   "specs": [
+    "2015",
+    "Manual",
+    "Diesel",
+    "Service history"
+   ],
+   "photo": "photos/car-sb-034.jpg",
+   "photos": [
+    "photos/car-sb-034.jpg",
+    "photos/car-sb-034-2.jpg",
+    "photos/car-sb-034-3.jpg",
+    "photos/car-sb-034-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-035",
+   "name": "2016 Citroen C4 Picasso VTR+ BlueHDi 1.6 auto",
+   "make": "Citroen",
+   "model": "C4 Picasso",
+   "year": 2016,
+   "price_nad": 170000,
+   "stages_nad": [
+    93500,
+    42500,
+    34000
+   ],
+   "specs": [
+    "2016",
+    "Automatic",
+    "Diesel",
+    "185,100 km",
+    "Service history",
+    "2 keys"
+   ],
+   "photo": "photos/car-sb-035.jpg",
+   "photos": [
+    "photos/car-sb-035.jpg",
+    "photos/car-sb-035-2.jpg",
+    "photos/car-sb-035-3.jpg",
+    "photos/car-sb-035-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-037",
+   "name": "2018 Kia Sportage 1 CRDi ISG 1.7",
+   "make": "Kia",
+   "model": "Sportage",
+   "year": 2018,
+   "price_nad": 175000,
+   "stages_nad": [
+    96250,
+    43750,
+    35000
+   ],
+   "specs": [
+    "2018",
+    "Manual",
+    "Diesel",
+    "Service history",
+    "2 keys"
+   ],
+   "photo": "photos/car-sb-037.jpg",
+   "photos": [
+    "photos/car-sb-037.jpg",
+    "photos/car-sb-037-2.jpg",
+    "photos/car-sb-037-3.jpg",
+    "photos/car-sb-037-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-039",
+   "name": "2018 Vauxhall Astra 1.6 CDTi Tech Line Nav estate",
+   "make": "Vauxhall",
+   "model": "Astra",
+   "year": 2018,
+   "price_nad": 175000,
+   "stages_nad": [
+    96250,
+    43750,
+    35000
+   ],
+   "specs": [
+    "2018",
+    "Manual",
+    "Diesel",
+    "188,300 km",
+    "Service history",
+    "2 keys"
+   ],
+   "photo": "photos/car-sb-039.jpg",
+   "photos": [
+    "photos/car-sb-039.jpg",
+    "photos/car-sb-039-2.jpg",
+    "photos/car-sb-039-3.jpg",
+    "photos/car-sb-039-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-040",
+   "name": "2015 Kia Sportage Axis Edition 1.7 CRDi",
+   "make": "Kia",
+   "model": "Sportage",
+   "year": 2015,
+   "price_nad": 180000,
+   "stages_nad": [
+    99000,
+    45000,
+    36000
+   ],
+   "specs": [
+    "2015",
+    "Manual",
+    "Diesel",
+    "Service history"
+   ],
+   "photo": "photos/car-sb-040.jpg",
+   "photos": [
+    "photos/car-sb-040.jpg",
+    "photos/car-sb-040-2.jpg",
+    "photos/car-sb-040-3.jpg",
+    "photos/car-sb-040-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-041",
+   "name": "2015 Kia Sportage 3 1.7 CRDi 2WD",
+   "make": "Kia",
+   "model": "Sportage",
+   "year": 2015,
+   "price_nad": 180000,
+   "stages_nad": [
+    99000,
+    45000,
+    36000
+   ],
+   "specs": [
+    "2015",
+    "Manual",
+    "Diesel",
+    "Service history"
+   ],
+   "photo": "photos/car-sb-041.jpg",
+   "photos": [
+    "photos/car-sb-041.jpg",
+    "photos/car-sb-041-2.jpg",
+    "photos/car-sb-041-3.jpg",
+    "photos/car-sb-041-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-042",
+   "name": "2015 Toyota Auris 1.4 D-4D Icon Plus",
+   "make": "Toyota",
+   "model": "Auris",
+   "year": 2015,
+   "price_nad": 180000,
+   "stages_nad": [
+    99000,
+    45000,
+    36000
+   ],
+   "specs": [
+    "2015",
+    "Manual",
+    "Diesel",
+    "221,800 km",
+    "2 keys"
+   ],
+   "photo": "photos/car-sb-042.jpg",
+   "photos": [
+    "photos/car-sb-042.jpg",
+    "photos/car-sb-042-2.jpg",
+    "photos/car-sb-042-3.jpg",
+    "photos/car-sb-042-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-044",
+   "name": "2015 Nissan Qashqai Acenta 1.5 dCi",
+   "make": "Nissan",
+   "model": "Qashqai",
+   "year": 2015,
+   "price_nad": 185000,
+   "stages_nad": [
+    101750,
+    46250,
+    37000
+   ],
+   "specs": [
+    "2015",
+    "Manual",
+    "Diesel"
+   ],
+   "photo": "photos/car-sb-044.jpg",
+   "photos": [
+    "photos/car-sb-044.jpg",
+    "photos/car-sb-044-2.jpg",
+    "photos/car-sb-044-3.jpg",
+    "photos/car-sb-044-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-046",
+   "name": "2016 Volkswagen Golf 1.6 TDI hatch",
+   "make": "Volkswagen",
+   "model": "Golf",
+   "year": 2016,
+   "price_nad": 185000,
+   "stages_nad": [
+    101750,
+    46250,
+    37000
+   ],
+   "specs": [
+    "2016",
+    "Manual",
+    "Diesel",
+    "Service history"
+   ],
+   "photo": "photos/car-sb-046.jpg",
+   "photos": [
+    "photos/car-sb-046.jpg",
+    "photos/car-sb-046-2.jpg",
+    "photos/car-sb-046-3.jpg",
+    "photos/car-sb-046-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-047",
+   "name": "2017 Renault Clio Dynamique S Nav 1.5 dCi",
+   "make": "Renault",
+   "model": "Clio",
+   "year": 2017,
+   "price_nad": 185000,
+   "stages_nad": [
+    101750,
+    46250,
+    37000
+   ],
+   "specs": [
+    "2017",
+    "Manual",
+    "Diesel",
+    "164,600 km",
+    "Service history"
+   ],
+   "photo": "photos/car-sb-047.jpg",
+   "photos": [
+    "photos/car-sb-047.jpg",
+    "photos/car-sb-047-2.jpg",
+    "photos/car-sb-047-3.jpg",
+    "photos/car-sb-047-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-048",
+   "name": "2017 Peugeot 308 1.6 HDi 120 Allure",
+   "make": "Peugeot",
+   "model": "308",
+   "year": 2017,
+   "price_nad": 185000,
+   "stages_nad": [
+    101750,
+    46250,
+    37000
+   ],
+   "specs": [
+    "2017",
+    "Manual",
+    "Diesel",
+    "207,600 km",
+    "Service history",
+    "2 keys"
+   ],
+   "photo": "photos/car-sb-048.jpg",
+   "photos": [
+    "photos/car-sb-048.jpg",
+    "photos/car-sb-048-2.jpg",
+    "photos/car-sb-048-3.jpg"
+   ]
+  },
+  {
+   "id": "sb-050",
+   "name": "2015 Nissan X-Trail 1.6 dCi",
+   "make": "Nissan",
+   "model": "X-Trail",
+   "year": 2015,
+   "price_nad": 185000,
+   "stages_nad": [
+    101750,
+    46250,
+    37000
+   ],
+   "specs": [
+    "2015",
+    "Manual",
+    "Diesel",
+    "197,900 km",
+    "Service history",
+    "2 keys"
+   ],
+   "photo": "photos/car-sb-050.jpg",
+   "photos": [
+    "photos/car-sb-050.jpg",
+    "photos/car-sb-050-2.jpg"
+   ]
+  },
+  {
+   "id": "sb-051",
+   "name": "2016 Peugeot 3008 Allure 1.6 HDi",
+   "make": "Peugeot",
+   "model": "3008",
+   "year": 2016,
+   "price_nad": 185000,
+   "stages_nad": [
+    101750,
+    46250,
+    37000
+   ],
+   "specs": [
+    "2016",
+    "Manual",
+    "Diesel",
+    "159,300 km",
+    "Service history",
+    "2 keys"
+   ],
+   "photo": "photos/car-sb-051.jpg",
+   "photos": [
+    "photos/car-sb-051.jpg",
+    "photos/car-sb-051-2.jpg",
+    "photos/car-sb-051-3.jpg",
+    "photos/car-sb-051-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-052",
+   "name": "2016 Ford Kuga Titanium 2.0 TDCi 150",
+   "make": "Ford",
+   "model": "Kuga",
+   "year": 2016,
+   "price_nad": 190000,
+   "stages_nad": [
+    104500,
+    47500,
+    38000
+   ],
+   "specs": [
+    "2016",
+    "Manual",
+    "Diesel",
+    "2 keys"
+   ],
+   "photo": "photos/car-sb-052.jpg",
+   "photos": [
+    "photos/car-sb-052.jpg",
+    "photos/car-sb-052-2.jpg",
+    "photos/car-sb-052-3.jpg",
+    "photos/car-sb-052-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-053",
+   "name": "2016 Kia Sportage 1 CRDi ISG 1.7",
+   "make": "Kia",
+   "model": "Sportage",
+   "year": 2016,
+   "price_nad": 190000,
+   "stages_nad": [
+    104500,
+    47500,
+    38000
+   ],
+   "specs": [
+    "2016",
+    "Manual",
+    "Diesel",
+    "Service history",
+    "2 keys"
+   ],
+   "photo": "photos/car-sb-053.jpg",
+   "photos": [
+    "photos/car-sb-053.jpg",
+    "photos/car-sb-053-2.jpg",
+    "photos/car-sb-053-3.jpg",
+    "photos/car-sb-053-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-054",
+   "name": "2015 Hyundai Tucson 1.7 CRDi, trim not stated",
+   "make": "Hyundai",
+   "model": "Tucson",
+   "year": 2015,
+   "price_nad": 190000,
+   "stages_nad": [
+    104500,
+    47500,
+    38000
+   ],
+   "specs": [
+    "2015",
+    "Manual",
+    "Diesel"
+   ],
+   "photo": "photos/car-sb-054.jpg",
+   "photos": [
+    "photos/car-sb-054.jpg",
+    "photos/car-sb-054-2.jpg",
+    "photos/car-sb-054-3.jpg",
+    "photos/car-sb-054-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-055",
+   "name": "2015 Hyundai Tucson SE Nav CRDi 2.0 4WD",
+   "make": "Hyundai",
+   "model": "Tucson",
+   "year": 2015,
+   "price_nad": 190000,
+   "stages_nad": [
+    104500,
+    47500,
+    38000
+   ],
+   "specs": [
+    "2015",
+    "Manual",
+    "Diesel",
+    "Service history",
+    "2 keys"
+   ],
+   "photo": "photos/car-sb-055.jpg",
+   "photos": [
+    "photos/car-sb-055.jpg",
+    "photos/car-sb-055-2.jpg",
+    "photos/car-sb-055-3.jpg",
+    "photos/car-sb-055-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-056",
+   "name": "2017 Skoda Octavia 2.0 TDI hatch",
+   "make": "Skoda",
+   "model": "Octavia",
+   "year": 2017,
+   "price_nad": 190000,
+   "stages_nad": [
+    104500,
+    47500,
+    38000
+   ],
+   "specs": [
+    "2017",
+    "Manual",
+    "Diesel"
+   ],
+   "photo": "photos/car-sb-056.jpg",
+   "photos": [
+    "photos/car-sb-056.jpg",
+    "photos/car-sb-056-2.jpg",
+    "photos/car-sb-056-3.jpg",
+    "photos/car-sb-056-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-057",
+   "name": "2016 Renault Clio Dynamique NAV 1.5 dCi",
+   "make": "Renault",
+   "model": "Clio",
+   "year": 2016,
+   "price_nad": 190000,
+   "stages_nad": [
+    104500,
+    47500,
+    38000
+   ],
+   "specs": [
+    "2016",
+    "Manual",
+    "Diesel",
+    "Service history",
+    "2 keys"
+   ],
+   "photo": "photos/car-sb-057.jpg",
+   "photos": [
+    "photos/car-sb-057.jpg",
+    "photos/car-sb-057-2.jpg",
+    "photos/car-sb-057-3.jpg",
+    "photos/car-sb-057-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-058",
+   "name": "2018 Vauxhall Corsa 1.3 CDTi",
+   "make": "Vauxhall",
+   "model": "Corsa",
+   "year": 2018,
+   "price_nad": 190000,
+   "stages_nad": [
+    104500,
+    47500,
+    38000
+   ],
+   "specs": [
+    "2018",
+    "Manual",
+    "Diesel",
+    "183,500 km",
+    "Service history",
+    "2 keys"
+   ],
+   "photo": "photos/car-sb-058.jpg",
+   "photos": [
+    "photos/car-sb-058.jpg",
+    "photos/car-sb-058-3.jpg",
+    "photos/car-sb-058-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-059",
+   "name": "2016 Ford Fiesta 1.5 TDCi Zetec",
+   "make": "Ford",
+   "model": "Fiesta",
+   "year": 2016,
+   "price_nad": 190000,
+   "stages_nad": [
+    104500,
+    47500,
+    38000
+   ],
+   "specs": [
+    "2016",
+    "Manual",
+    "Diesel",
+    "159,300 km",
+    "Service history"
+   ],
+   "photo": "photos/car-sb-059.jpg",
+   "photos": [
+    "photos/car-sb-059.jpg",
+    "photos/car-sb-059-2.jpg",
+    "photos/car-sb-059-3.jpg",
+    "photos/car-sb-059-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-060",
+   "name": "2017 Honda CR-V 1.6 i-DTEC SE Plus Navi",
+   "make": "Honda",
+   "model": "CR-V",
+   "year": 2017,
+   "price_nad": 190000,
+   "stages_nad": [
+    104500,
+    47500,
+    38000
+   ],
+   "specs": [
+    "2017",
+    "Manual",
+    "Diesel",
+    "358,900 km",
+    "2 keys"
+   ],
+   "photo": "photos/car-sb-060.jpg",
+   "photos": [
+    "photos/car-sb-060.jpg",
+    "photos/car-sb-060-2.jpg",
+    "photos/car-sb-060-3.jpg",
+    "photos/car-sb-060-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-061",
+   "name": "2017 Nissan X-Trail 1.6 dCi",
+   "make": "Nissan",
+   "model": "X-Trail",
+   "year": 2017,
+   "price_nad": 190000,
+   "stages_nad": [
+    104500,
+    47500,
+    38000
+   ],
+   "specs": [
+    "2017",
+    "Manual",
+    "Diesel",
+    "199,200 km",
+    "Service history"
+   ],
+   "photo": "photos/car-sb-061.jpg",
+   "photos": [
+    "photos/car-sb-061.jpg",
+    "photos/car-sb-061-2.jpg",
+    "photos/car-sb-061-3.jpg",
+    "photos/car-sb-061-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-062",
+   "name": "2017 Renault Kadjar 1.5 dCi Dynamique Nav",
+   "make": "Renault",
+   "model": "Kadjar",
+   "year": 2017,
+   "price_nad": 190000,
+   "stages_nad": [
+    104500,
+    47500,
+    38000
+   ],
+   "specs": [
+    "2017",
+    "Manual",
+    "Diesel",
+    "165,300 km",
+    "Service history",
+    "2 keys"
+   ],
+   "photo": "photos/car-sb-062.jpg",
+   "photos": [
+    "photos/car-sb-062.jpg",
+    "photos/car-sb-062-2.jpg",
+    "photos/car-sb-062-3.jpg",
+    "photos/car-sb-062-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-064",
+   "name": "2015 Nissan Navara Tekna 2.5 DCi",
+   "make": "Nissan",
+   "model": "Navara",
+   "year": 2015,
+   "price_nad": 235000,
+   "stages_nad": [
+    129250,
+    58750,
+    47000
+   ],
+   "specs": [
+    "2015",
+    "Manual",
+    "Diesel",
+    "247,700 km",
+    "Service history",
+    "2 keys"
+   ],
+   "photo": "photos/car-sb-064.jpg",
+   "photos": [
+    "photos/car-sb-064.jpg",
+    "photos/car-sb-064-2.jpg",
+    "photos/car-sb-064-3.jpg",
+    "photos/car-sb-064-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-066",
+   "name": "2015 Ford Ranger 2.2",
+   "make": "Ford",
+   "model": "Ranger",
+   "year": 2015,
+   "price_nad": 245000,
+   "stages_nad": [
+    134750,
+    61250,
+    49000
+   ],
+   "specs": [
+    "2015",
+    "Manual",
+    "Diesel",
+    "255,900 km"
+   ],
+   "photo": "photos/car-sb-066.jpg",
+   "photos": [
+    "photos/car-sb-066.jpg",
+    "photos/car-sb-066-2.jpg",
+    "photos/car-sb-066-3.jpg",
+    "photos/car-sb-066-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-067",
+   "name": "2015 Mitsubishi L200 double cab 2.5 TD",
+   "make": "Mitsubishi",
+   "model": "L200",
+   "year": 2015,
+   "price_nad": 245000,
+   "stages_nad": [
+    134750,
+    61250,
+    49000
+   ],
+   "specs": [
+    "2015",
+    "Manual",
+    "Diesel",
+    "140,000 km"
+   ],
+   "photo": "photos/car-sb-067.jpg",
+   "photos": [
+    "photos/car-sb-067.jpg",
+    "photos/car-sb-067-2.jpg",
+    "photos/car-sb-067-3.jpg",
+    "photos/car-sb-067-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-068",
+   "name": "2015 Mitsubishi L200 Trojan double cab 2.5 DiD",
+   "make": "Mitsubishi",
+   "model": "L200",
+   "year": 2015,
+   "price_nad": 245000,
+   "stages_nad": [
+    134750,
+    61250,
+    49000
+   ],
+   "specs": [
+    "2015",
+    "Manual",
+    "Diesel",
+    "214,000 km"
+   ],
+   "photo": "photos/car-sb-068.jpg",
+   "photos": [
+    "photos/car-sb-068.jpg",
+    "photos/car-sb-068-2.jpg",
+    "photos/car-sb-068-3.jpg",
+    "photos/car-sb-068-4.jpg"
+   ]
+  }
+ ]
+}
