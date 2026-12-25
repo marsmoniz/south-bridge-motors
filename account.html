@@ -281,11 +281,48 @@ footer a{color:var(--accent)}
   body{padding-bottom:calc(84px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+
+/* black-to-white tinted fade (25 Dec 2026): black top, grey transition, white below */
+:root{--bg:#fafafa;--surface:#ffffff;--surface2:#f4f4f4;--ink:#111111;--muted:#5c5c5c;
+ --line:#e2e2e2;--accent:#111111;--accent-hover:#333333;--accent-tint:#f0f0f0;
+ --shadow:0 14px 36px rgba(0,0,0,.14);color-scheme:light}
+body{background:linear-gradient(180deg,#000000 0,#0d0d0d 380px,#262626 560px,#737373 760px,#c4c4c4 940px,#fafafa 1120px);color:var(--ink)}
+section,.hero,.trust,#how-to-buy,.protect,#shipping,#start,.calc-section{background:transparent}
+.trust{border-block:1px solid var(--line)}
+#cars-for-sale{background:transparent}
+.cars-head,.cars-head p{color:#f5f5f5}
+.cars-head .eyebrow{color:#ffffff}
+.cars-head p{color:#e0e0e0}
+.cars-search{color:#f5f5f5}
+.cars-search input{background:#ffffff;color:#111111;border-color:#d9d9d9}
+.cars-count,.cars-loading{color:#e0e0e0}
+.car{color:var(--ink);box-shadow:0 10px 30px rgba(0,0,0,.18)}
+main>section:first-of-type .section-head{color:#f5f5f5}
+main>section:first-of-type .section-head p{color:#e0e0e0}
+main>section:first-of-type .section-head .eyebrow{color:#ffffff}
+#shipping .how-grid>div:first-child>h2{color:#f5f5f5}
+#shipping .how-grid>div:first-child>.eyebrow{color:#ffffff}
+#shipping .how-grid>div:first-child>.muted{color:#e0e0e0}
+#shipping .how-grid>div:first-child>.muted b{color:#ffffff!important}
+.btn-accent,.btn-dark{background:#111111;color:#ffffff}
+.btn-accent:hover,.btn-dark:hover{background:#333333;color:#ffffff}
+.btn-ghost{background:#ffffff;border-color:#d9d9d9;color:#111111}
+.btn-ghost:hover{border-color:#111111;color:#111111}
+.btn-light{background:#ffffff;border-color:#ffffff;color:#111111}
+.stage-num,.protect-card .p-num{background:#111111;color:#ffffff}
+.preset:hover,.preset[aria-pressed="true"]{background:#111111;border-color:#111111;color:#ffffff}
+.route-card{background:rgba(255,255,255,.94);color:#111111;border-color:#e2e2e2}
+.route-meta{color:#5c5c5c}.route-meta b{color:#111111}
+.nav{background:rgba(250,250,250,.94)}
+footer{background:transparent;color:#5c5c5c}
+footer a{color:#111111}
+:focus-visible{outline-color:#737373}
+input::placeholder,textarea::placeholder{color:#8a8a8a}
 </style>
 </head>
 <body>
 <section class="page-hero" aria-label="South Bridge Motors">
-  <img class="lot-hero-bg" data-sb-photo="photos/hero-lot.webp" src="photos/hero-lot.webp" alt="" aria-hidden="true">
+  <img class="lot-hero-bg" data-sb-photo="photos/hero-lot.webp" src="photos/hero-lot.webp?v=20261225b" alt="" aria-hidden="true">
   <div class="lot-hero-shade" aria-hidden="true"></div>
   <div class="wrap page-hero-in">
     <header class="lot-nav">
@@ -371,7 +408,7 @@ footer a{color:var(--accent)}
   <a class="btn btn-dark" href="https://wa.me/264812928024?text=Hello%20South%20Bridge%20Motors%2C%20I%27m%20interested%20in%20reserving%20a%20car.%20Please%20send%20me%20the%20details." target="_blank" rel="noopener">Reserve on WhatsApp</a>
 </div>
 
-<script src="assets.js"></script>
+<script src="assets.js?v=20261225b"></script>
 <script>
 (function(){
 "use strict";
