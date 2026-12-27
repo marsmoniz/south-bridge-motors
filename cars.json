@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26",
- "count": 65,
+ "updated": "2026-12-27",
+ "count": 60,
  "cars": [
   {
    "id": "sb-001",
@@ -28,34 +28,6 @@
     "photos/car-sb-001-2.jpg",
     "photos/car-sb-001-3.jpg",
     "photos/car-sb-001-4.jpg"
-   ]
-  },
-  {
-   "id": "sb-003",
-   "name": "2015 Peugeot 2008 Active 1.6 HDi",
-   "make": "Peugeot",
-   "model": "2008",
-   "year": 2015,
-   "price_nad": 125000,
-   "stages_nad": [
-    68750,
-    31250,
-    25000
-   ],
-   "specs": [
-    "2015",
-    "Manual",
-    "Diesel",
-    "206,000 km",
-    "Service history",
-    "2 keys"
-   ],
-   "photo": "photos/car-sb-003.jpg",
-   "photos": [
-    "photos/car-sb-003.jpg",
-    "photos/car-sb-003-2.jpg",
-    "photos/car-sb-003-3.jpg",
-    "photos/car-sb-003-4.jpg"
    ]
   },
   {
@@ -216,34 +188,6 @@
     "photos/car-sb-016-2.jpg",
     "photos/car-sb-016-3.jpg",
     "photos/car-sb-016-4.jpg"
-   ]
-  },
-  {
-   "id": "sb-017",
-   "name": "2015 Ford Focus 1.5 TDCi Zetec hatch",
-   "make": "Ford",
-   "model": "Focus",
-   "year": 2015,
-   "price_nad": 150000,
-   "stages_nad": [
-    82500,
-    37500,
-    30000
-   ],
-   "specs": [
-    "2015",
-    "Manual",
-    "Diesel",
-    "219,900 km",
-    "Service history",
-    "2 keys"
-   ],
-   "photo": "photos/car-sb-017.jpg",
-   "photos": [
-    "photos/car-sb-017.jpg",
-    "photos/car-sb-017-2.jpg",
-    "photos/car-sb-017-3.jpg",
-    "photos/car-sb-017-4.jpg"
    ]
   },
   {
@@ -538,33 +482,6 @@
     "photos/car-sb-028-2.jpg",
     "photos/car-sb-028-3.jpg",
     "photos/car-sb-028-4.jpg"
-   ]
-  },
-  {
-   "id": "sb-029",
-   "name": "2015 Renault Megane Coupe Dynamique Nav 1.5 dCi",
-   "make": "Renault",
-   "model": "Megane",
-   "year": 2015,
-   "price_nad": 160000,
-   "stages_nad": [
-    88000,
-    40000,
-    32000
-   ],
-   "specs": [
-    "2015",
-    "Manual",
-    "Diesel",
-    "114,300 km",
-    "Service history"
-   ],
-   "photo": "photos/car-sb-029.jpg",
-   "photos": [
-    "photos/car-sb-029.jpg",
-    "photos/car-sb-029-2.jpg",
-    "photos/car-sb-029-3.jpg",
-    "photos/car-sb-029-4.jpg"
    ]
   },
   {
@@ -1203,60 +1120,6 @@
     "photos/car-sb-058.jpg",
     "photos/car-sb-058-3.jpg",
     "photos/car-sb-058-4.jpg"
-   ]
-  },
-  {
-   "id": "sb-059",
-   "name": "2016 Ford Fiesta 1.5 TDCi Zetec",
-   "make": "Ford",
-   "model": "Fiesta",
-   "year": 2016,
-   "price_nad": 190000,
-   "stages_nad": [
-    104500,
-    47500,
-    38000
-   ],
-   "specs": [
-    "2016",
-    "Manual",
-    "Diesel",
-    "159,300 km",
-    "Service history"
-   ],
-   "photo": "photos/car-sb-059.jpg",
-   "photos": [
-    "photos/car-sb-059.jpg",
-    "photos/car-sb-059-2.jpg",
-    "photos/car-sb-059-3.jpg",
-    "photos/car-sb-059-4.jpg"
-   ]
-  },
-  {
-   "id": "sb-060",
-   "name": "2017 Honda CR-V 1.6 i-DTEC SE Plus Navi",
-   "make": "Honda",
-   "model": "CR-V",
-   "year": 2017,
-   "price_nad": 190000,
-   "stages_nad": [
-    104500,
-    47500,
-    38000
-   ],
-   "specs": [
-    "2017",
-    "Manual",
-    "Diesel",
-    "358,900 km",
-    "2 keys"
-   ],
-   "photo": "photos/car-sb-060.jpg",
-   "photos": [
-    "photos/car-sb-060.jpg",
-    "photos/car-sb-060-2.jpg",
-    "photos/car-sb-060-3.jpg",
-    "photos/car-sb-060-4.jpg"
    ]
   },
   {
