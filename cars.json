@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27",
- "count": 60,
+ "updated": "2026-12-28",
+ "count": 59,
  "cars": [
   {
    "id": "sb-001",
@@ -1335,34 +1335,6 @@
     "photos/car-sb-070-2.jpg",
     "photos/car-sb-070-3.jpg",
     "photos/car-sb-070-4.jpg"
-   ]
-  },
-  {
-   "id": "sb-071",
-   "name": "2016 Mazda CX-5 SE-L Nav 2.2 SKYACTIV-D",
-   "make": "Mazda",
-   "model": "CX-5",
-   "year": 2016,
-   "price_nad": 145000,
-   "stages_nad": [
-    79750,
-    36250,
-    29000
-   ],
-   "specs": [
-    "2016",
-    "Manual",
-    "Diesel",
-    "223,500 km",
-    "Service history",
-    "Sat nav"
-   ],
-   "photo": "photos/car-sb-071.jpg",
-   "photos": [
-    "photos/car-sb-071.jpg",
-    "photos/car-sb-071-2.jpg",
-    "photos/car-sb-071-3.jpg",
-    "photos/car-sb-071-4.jpg"
    ]
   },
   {
