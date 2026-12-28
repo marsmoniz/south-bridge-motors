@@ -124,7 +124,7 @@ section[id]{scroll-margin-top:74px}
 .delivery span:first-child{color:var(--accent);font-weight:700}
 .car .btn{margin-top:auto;width:100%}
 .car-photo{position:relative}
-.car-gallery{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.car-gallery{display:flex;overflow-x:auto;background:#141414;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .car-gallery::-webkit-scrollbar{display:none}
 .car-gallery img{flex:0 0 100%;scroll-snap-align:start}
 .gal-btn{position:absolute;top:50%;transform:translateY(-50%);width:38px;height:38px;border-radius:999px;border:1px solid rgba(255,255,255,.7);background:rgba(24,24,24,.55);color:#fff;font-size:1.25rem;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
@@ -322,7 +322,7 @@ input::placeholder,textarea::placeholder{color:#8a8a8a}
 </head>
 <body>
 <section class="lot-hero" id="top" aria-label="South Bridge Motors">
-  <img class="lot-hero-bg" data-sb-photo="photos/hero-lot.webp" src="photos/hero-lot.webp?v=20261225b" alt="" aria-hidden="true">
+  <img class="lot-hero-bg" data-sb-photo="photos/hero-lot.webp" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="" aria-hidden="true">
   <div class="lot-hero-shade" aria-hidden="true"></div>
   <div class="wrap lot-hero-in">
     <header class="lot-nav">
@@ -380,7 +380,7 @@ input::placeholder,textarea::placeholder{color:#8a8a8a}
       </div>
     </div>
     <figure class="hero-photo" style="margin:0">
-      <img data-sb-photo="photos/intro-car.jpg" src="photos/intro-car.jpg" alt="Toyota Hilux double-cab diesel bakkie on a gravel road" width="1080" height="720">
+      <img data-sb-photo="photos/intro-car.jpg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Toyota Hilux double-cab diesel bakkie on a gravel road" width="1080" height="720">
       <figcaption class="route-card">
         <div class="route"><span class="dot"></span> Order confirmed <span class="leg"></span><span class="dot"></span> Shipped <span class="leg"></span><span class="dot"></span> Walvis Bay · Windhoek</div>
         <div class="route-meta"><span><b>8–10 weeks</b> to delivery</span><span><b>55 / 25 / 20</b> staged payments</span><span><b>Right-hand drive</b></span></div>
@@ -445,13 +445,34 @@ input::placeholder,textarea::placeholder{color:#8a8a8a}
   <a class="btn btn-dark" href="https://wa.me/264812928024?text=Hello%20South%20Bridge%20Motors%2C%20I%27m%20interested%20in%20reserving%20a%20car.%20Please%20send%20me%20the%20details." target="_blank" rel="noopener">Reserve on WhatsApp</a>
 </div>
 
-<script src="assets.js?v=20261225b"></script>
-<script src="photos-1.js?v=20261227"></script>
-<script src="photos-2.js?v=20261227"></script>
-<script src="photos-3.js"></script>
-<script src="photos-4.js?v=20261227"></script>
-<script src="photos-5.js"></script>
-<script src="photos-6.js?v=20261225d"></script>
+<script>
+/* Photos load after the page renders (28 Dec 2026 fix): the photo chunks total ~17MB
+   and previously blocked the cars from appearing on phone connections. */
+window.SB_LAZY_PHOTOS=true;
+(function(){
+var queue=["assets.js?v=20261225b","photos-1.js?v=20261227","photos-2.js?v=20261227","photos-3.js","photos-4.js?v=20261227","photos-5.js","photos-6.js?v=20261228"];
+function apply(){
+  if(!window.SB_PHOTOS)return;
+  Array.prototype.forEach.call(document.querySelectorAll("img[data-sb-photo],img[data-photo]"),function(img){
+    var p=img.getAttribute("data-sb-photo")||img.getAttribute("data-photo");
+    if(p&&window.SB_PHOTOS[p]&&img.getAttribute("data-sb-applied")!==p){img.src=window.SB_PHOTOS[p];img.setAttribute("data-sb-applied",p)}
+  });
+}
+window.SB_APPLY_PHOTOS=apply;
+function next(){
+  if(!queue.length)return;
+  var s=document.createElement("script");
+  s.src=queue.shift();
+  s.onload=function(){apply();next()};
+  s.onerror=function(){next()};
+  document.head.appendChild(s);
+}
+var started=false;
+function start(){if(started)return;started=true;apply();next()}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",function(){setTimeout(start,50)});
+else setTimeout(start,50);
+})();
+</script>
 <script>
 (function(){
 "use strict";
@@ -542,7 +563,7 @@ function carCard(car){
   var st=stagesFor(car.price_nad);
   var specs=(car.specs||[]).map(function(x){return "<li>"+esc(x)+"</li>"}).join("");
   var photos=(car.photos&&car.photos.length)?car.photos:(car.photo?[car.photo]:[]);
-  var imgs=photos.map(function(src,i){var u=(window.SB_PHOTOS&&window.SB_PHOTOS[src])||src;return '<img src="'+esc(u)+'" alt="'+esc(car.name)+' photo '+(i+1)+' of '+photos.length+'" loading="lazy">'}).join("");
+  var imgs=photos.map(function(src,i){var u=(window.SB_PHOTOS&&window.SB_PHOTOS[src])||(window.SB_LAZY_PHOTOS?"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==":src);return '<img data-photo="'+esc(src)+'" src="'+esc(u)+'" alt="'+esc(car.name)+' photo '+(i+1)+' of '+photos.length+'" loading="lazy">'}).join("");
   var gal=photos.length>1
     ? '<button type="button" class="gal-btn gal-prev" data-gal="-1" aria-label="Previous photo">&#8249;</button>'
       +'<button type="button" class="gal-btn gal-next" data-gal="1" aria-label="Next photo">&#8250;</button>'
@@ -572,6 +593,7 @@ function renderCars(list){
   var grid=$("carsGrid"); if(!grid)return;
   grid.innerHTML=list.length?list.map(carCard).join(""):'<p class="cars-loading">No cars match that search. Message us on WhatsApp and we will source one for you.</p>';
   $("carsCount").textContent=list.length+" car"+(list.length===1?"":"s")+" available";
+  if(window.SB_APPLY_PHOTOS)window.SB_APPLY_PHOTOS();
 }
 function renderPresets(cars){
   var row=$("presetRow"); if(!row)return;

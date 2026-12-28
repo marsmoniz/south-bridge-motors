@@ -322,7 +322,7 @@ input::placeholder,textarea::placeholder{color:#8a8a8a}
 </head>
 <body>
 <section class="page-hero" aria-label="South Bridge Motors">
-  <img class="lot-hero-bg" data-sb-photo="photos/hero-lot.webp" src="photos/hero-lot.webp?v=20261225b" alt="" aria-hidden="true">
+  <img class="lot-hero-bg" data-sb-photo="photos/hero-lot.webp" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="" aria-hidden="true">
   <div class="lot-hero-shade" aria-hidden="true"></div>
   <div class="wrap page-hero-in">
     <header class="lot-nav">
@@ -406,7 +406,34 @@ input::placeholder,textarea::placeholder{color:#8a8a8a}
   <a class="btn btn-dark" href="https://wa.me/264812928024?text=Hello%20South%20Bridge%20Motors%2C%20I%27m%20interested%20in%20reserving%20a%20car.%20Please%20send%20me%20the%20details." target="_blank" rel="noopener">Reserve on WhatsApp</a>
 </div>
 
-<script src="assets.js?v=20261225b"></script>
+<script>
+/* Photos load after the page renders (28 Dec 2026 fix): the photo chunks total ~17MB
+   and previously blocked the cars from appearing on phone connections. */
+window.SB_LAZY_PHOTOS=true;
+(function(){
+var queue=["assets.js?v=20261225b"];
+function apply(){
+  if(!window.SB_PHOTOS)return;
+  Array.prototype.forEach.call(document.querySelectorAll("img[data-sb-photo],img[data-photo]"),function(img){
+    var p=img.getAttribute("data-sb-photo")||img.getAttribute("data-photo");
+    if(p&&window.SB_PHOTOS[p]&&img.getAttribute("data-sb-applied")!==p){img.src=window.SB_PHOTOS[p];img.setAttribute("data-sb-applied",p)}
+  });
+}
+window.SB_APPLY_PHOTOS=apply;
+function next(){
+  if(!queue.length)return;
+  var s=document.createElement("script");
+  s.src=queue.shift();
+  s.onload=function(){apply();next()};
+  s.onerror=function(){next()};
+  document.head.appendChild(s);
+}
+var started=false;
+function start(){if(started)return;started=true;apply();next()}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",function(){setTimeout(start,50)});
+else setTimeout(start,50);
+})();
+</script>
 <script>
 (function(){
 "use strict";
