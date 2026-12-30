@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28",
- "count": 59,
+ "updated": "2026-12-30",
+ "count": 53,
  "cars": [
   {
    "id": "sb-001",
@@ -402,34 +402,6 @@
    ]
   },
   {
-   "id": "sb-026",
-   "name": "2016 Renault Megane 1.5 dCi facelift",
-   "make": "Renault",
-   "model": "Megane",
-   "year": 2016,
-   "price_nad": 155000,
-   "stages_nad": [
-    85250,
-    38750,
-    31000
-   ],
-   "specs": [
-    "2016",
-    "Manual",
-    "Diesel",
-    "129,700 km",
-    "Service history",
-    "2 keys"
-   ],
-   "photo": "photos/car-sb-026.jpg",
-   "photos": [
-    "photos/car-sb-026.jpg",
-    "photos/car-sb-026-2.jpg",
-    "photos/car-sb-026-3.jpg",
-    "photos/car-sb-026-4.jpg"
-   ]
-  },
-  {
    "id": "sb-027",
    "name": "2016 Vauxhall Mokka X 1.6 CDTi Active",
    "make": "Vauxhall",
@@ -455,33 +427,6 @@
     "photos/car-sb-027-2.jpg",
     "photos/car-sb-027-3.jpg",
     "photos/car-sb-027-4.jpg"
-   ]
-  },
-  {
-   "id": "sb-028",
-   "name": "2015 Ford Kuga Titanium 2.0 TDCi 150",
-   "make": "Ford",
-   "model": "Kuga",
-   "year": 2015,
-   "price_nad": 160000,
-   "stages_nad": [
-    88000,
-    40000,
-    32000
-   ],
-   "specs": [
-    "2015",
-    "Manual",
-    "Diesel",
-    "Service history",
-    "2 keys"
-   ],
-   "photo": "photos/car-sb-028.jpg",
-   "photos": [
-    "photos/car-sb-028.jpg",
-    "photos/car-sb-028-2.jpg",
-    "photos/car-sb-028-3.jpg",
-    "photos/car-sb-028-4.jpg"
    ]
   },
   {
@@ -805,32 +750,6 @@
    ]
   },
   {
-   "id": "sb-046",
-   "name": "2016 Volkswagen Golf 1.6 TDI hatch",
-   "make": "Volkswagen",
-   "model": "Golf",
-   "year": 2016,
-   "price_nad": 185000,
-   "stages_nad": [
-    101750,
-    46250,
-    37000
-   ],
-   "specs": [
-    "2016",
-    "Manual",
-    "Diesel",
-    "Service history"
-   ],
-   "photo": "photos/car-sb-046.jpg",
-   "photos": [
-    "photos/car-sb-046.jpg",
-    "photos/car-sb-046-2.jpg",
-    "photos/car-sb-046-3.jpg",
-    "photos/car-sb-046-4.jpg"
-   ]
-  },
-  {
    "id": "sb-047",
    "name": "2017 Renault Clio Dynamique S Nav 1.5 dCi",
    "make": "Renault",
@@ -911,34 +830,6 @@
    ]
   },
   {
-   "id": "sb-051",
-   "name": "2016 Peugeot 3008 Allure 1.6 HDi",
-   "make": "Peugeot",
-   "model": "3008",
-   "year": 2016,
-   "price_nad": 185000,
-   "stages_nad": [
-    101750,
-    46250,
-    37000
-   ],
-   "specs": [
-    "2016",
-    "Manual",
-    "Diesel",
-    "159,300 km",
-    "Service history",
-    "2 keys"
-   ],
-   "photo": "photos/car-sb-051.jpg",
-   "photos": [
-    "photos/car-sb-051.jpg",
-    "photos/car-sb-051-2.jpg",
-    "photos/car-sb-051-3.jpg",
-    "photos/car-sb-051-4.jpg"
-   ]
-  },
-  {
    "id": "sb-052",
    "name": "2016 Ford Kuga Titanium 2.0 TDCi 150",
    "make": "Ford",
@@ -1014,33 +905,6 @@
     "photos/car-sb-054-2.jpg",
     "photos/car-sb-054-3.jpg",
     "photos/car-sb-054-4.jpg"
-   ]
-  },
-  {
-   "id": "sb-055",
-   "name": "2015 Hyundai Tucson SE Nav CRDi 2.0 4WD",
-   "make": "Hyundai",
-   "model": "Tucson",
-   "year": 2015,
-   "price_nad": 190000,
-   "stages_nad": [
-    104500,
-    47500,
-    38000
-   ],
-   "specs": [
-    "2015",
-    "Manual",
-    "Diesel",
-    "Service history",
-    "2 keys"
-   ],
-   "photo": "photos/car-sb-055.jpg",
-   "photos": [
-    "photos/car-sb-055.jpg",
-    "photos/car-sb-055-2.jpg",
-    "photos/car-sb-055-3.jpg",
-    "photos/car-sb-055-4.jpg"
    ]
   },
   {
@@ -1308,33 +1172,6 @@
     "photos/car-sb-069-2.jpg",
     "photos/car-sb-069-3.jpg",
     "photos/car-sb-069-4.jpg"
-   ]
-  },
-  {
-   "id": "sb-070",
-   "name": "2015 Peugeot 2008 Allure 1.6 e-HDi",
-   "make": "Peugeot",
-   "model": "2008",
-   "year": 2015,
-   "price_nad": 140000,
-   "stages_nad": [
-    77000,
-    35000,
-    28000
-   ],
-   "specs": [
-    "2015",
-    "Manual",
-    "Diesel",
-    "159,500 km",
-    "2 keys"
-   ],
-   "photo": "photos/car-sb-070.jpg",
-   "photos": [
-    "photos/car-sb-070.jpg",
-    "photos/car-sb-070-2.jpg",
-    "photos/car-sb-070-3.jpg",
-    "photos/car-sb-070-4.jpg"
    ]
   },
   {
