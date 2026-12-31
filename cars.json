@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-31",
- "count": 52,
+ "count": 51,
  "cars": [
   {
    "id": "sb-001",
@@ -216,30 +216,6 @@
     "photos/car-sb-019-2.jpg",
     "photos/car-sb-019-3.jpg",
     "photos/car-sb-019-4.jpg"
-   ]
-  },
-  {
-   "id": "sb-020",
-   "name": "2015 Vauxhall Corsa 1.3 CDTi ecoFlex Excite",
-   "make": "Vauxhall",
-   "model": "Corsa",
-   "year": 2015,
-   "price_nad": 150000,
-   "stages_nad": [
-    82500,
-    37500,
-    30000
-   ],
-   "specs": [
-    "2015",
-    "Manual",
-    "Diesel",
-    "165,400 km",
-    "Service history"
-   ],
-   "photo": "photos/car-sb-020.jpg",
-   "photos": [
-    "photos/car-sb-020.jpg"
    ]
   },
   {
