@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31",
- "count": 51,
+ "updated": "2027-01-01",
+ "count": 52,
  "cars": [
   {
    "id": "sb-001",
@@ -110,61 +110,6 @@
    ]
   },
   {
-   "id": "sb-013",
-   "name": "2016 Vauxhall Mokka 1.6 CDTi SRi",
-   "make": "Vauxhall",
-   "model": "Mokka",
-   "year": 2016,
-   "price_nad": 145000,
-   "stages_nad": [
-    79750,
-    36250,
-    29000
-   ],
-   "specs": [
-    "2016",
-    "Manual",
-    "Diesel",
-    "151,300 km",
-    "Service history",
-    "2 keys"
-   ],
-   "photo": "photos/car-sb-013.jpg",
-   "photos": [
-    "photos/car-sb-013.jpg",
-    "photos/car-sb-013-2.jpg",
-    "photos/car-sb-013-3.jpg",
-    "photos/car-sb-013-4.jpg"
-   ]
-  },
-  {
-   "id": "sb-016",
-   "name": "2015 Volkswagen Golf Match 1.6 TDI BlueMotion Tech hatch",
-   "make": "Volkswagen",
-   "model": "Golf",
-   "year": 2015,
-   "price_nad": 150000,
-   "stages_nad": [
-    82500,
-    37500,
-    30000
-   ],
-   "specs": [
-    "2015",
-    "Manual",
-    "Diesel",
-    "276,800 km",
-    "2 keys"
-   ],
-   "photo": "photos/car-sb-016.jpg",
-   "photos": [
-    "photos/car-sb-016.jpg",
-    "photos/car-sb-016-2.jpg",
-    "photos/car-sb-016-3.jpg",
-    "photos/car-sb-016-4.jpg"
-   ]
-  },
-  {
    "id": "sb-018",
    "name": "2018 Vauxhall Astra 1.6 CDTi Eco Tech Sports Tourer estate",
    "make": "Vauxhall",
@@ -270,32 +215,6 @@
     "photos/car-sb-022-2.jpg",
     "photos/car-sb-022-3.jpg",
     "photos/car-sb-022-4.jpg"
-   ]
-  },
-  {
-   "id": "sb-023",
-   "name": "2017 Ford Focus 1.5 TDCi Zetec hatch",
-   "make": "Ford",
-   "model": "Focus",
-   "year": 2017,
-   "price_nad": 155000,
-   "stages_nad": [
-    85250,
-    38750,
-    31000
-   ],
-   "specs": [
-    "2017",
-    "Manual",
-    "Diesel",
-    "212,400 km"
-   ],
-   "photo": "photos/car-sb-023.jpg",
-   "photos": [
-    "photos/car-sb-023.jpg",
-    "photos/car-sb-023-2.jpg",
-    "photos/car-sb-023-3.jpg",
-    "photos/car-sb-023-4.jpg"
    ]
   },
   {
@@ -591,32 +510,6 @@
     "photos/car-sb-040-2.jpg",
     "photos/car-sb-040-3.jpg",
     "photos/car-sb-040-4.jpg"
-   ]
-  },
-  {
-   "id": "sb-041",
-   "name": "2015 Kia Sportage 3 1.7 CRDi 2WD",
-   "make": "Kia",
-   "model": "Sportage",
-   "year": 2015,
-   "price_nad": 180000,
-   "stages_nad": [
-    99000,
-    45000,
-    36000
-   ],
-   "specs": [
-    "2015",
-    "Manual",
-    "Diesel",
-    "Service history"
-   ],
-   "photo": "photos/car-sb-041.jpg",
-   "photos": [
-    "photos/car-sb-041.jpg",
-    "photos/car-sb-041-2.jpg",
-    "photos/car-sb-041-3.jpg",
-    "photos/car-sb-041-4.jpg"
    ]
   },
   {
@@ -1288,34 +1181,6 @@
    ]
   },
   {
-   "id": "sb-081",
-   "name": "2015 Renault Captur Dynamique S Nav 1.5 dCi",
-   "make": "Renault",
-   "model": "Captur",
-   "year": 2015,
-   "price_nad": 130000,
-   "stages_nad": [
-    71500,
-    32500,
-    26000
-   ],
-   "specs": [
-    "2015",
-    "Manual",
-    "Diesel",
-    "200,600 km",
-    "2 keys",
-    "Sat nav"
-   ],
-   "photo": "photos/car-sb-081.jpg",
-   "photos": [
-    "photos/car-sb-081.jpg",
-    "photos/car-sb-081-2.jpg",
-    "photos/car-sb-081-3.jpg",
-    "photos/car-sb-081-4.jpg"
-   ]
-  },
-  {
    "id": "sb-082",
    "name": "2015 Peugeot 2008 Allure 1.6 e-HDi",
    "make": "Peugeot",
@@ -1369,6 +1234,174 @@
     "photos/car-sb-083-2.jpg",
     "photos/car-sb-083-3.jpg",
     "photos/car-sb-083-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-084",
+   "name": "2015 Ford Kuga 2.0 TDCi Titanium 4x4",
+   "make": "Ford",
+   "model": "Kuga",
+   "year": 2015,
+   "price_nad": 170000,
+   "stages_nad": [
+    93500,
+    42500,
+    34000
+   ],
+   "specs": [
+    "2015",
+    "Manual",
+    "Diesel",
+    "174,600 km",
+    "Service history",
+    "2 keys"
+   ],
+   "photo": "photos/car-sb-084.jpg",
+   "photos": [
+    "photos/car-sb-084.jpg",
+    "photos/car-sb-084-2.jpg",
+    "photos/car-sb-084-3.jpg",
+    "photos/car-sb-084-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-085",
+   "name": "2015 Kia Sportage 1.7 CRDi",
+   "make": "Kia",
+   "model": "Sportage",
+   "year": 2015,
+   "price_nad": 170000,
+   "stages_nad": [
+    93500,
+    42500,
+    34000
+   ],
+   "specs": [
+    "2015",
+    "Manual",
+    "Diesel",
+    "209,200 km",
+    "Full service history",
+    "Panoramic roof"
+   ],
+   "photo": "photos/car-sb-085.jpg",
+   "photos": [
+    "photos/car-sb-085.jpg",
+    "photos/car-sb-085-2.jpg",
+    "photos/car-sb-085-3.jpg",
+    "photos/car-sb-085-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-086",
+   "name": "2015 Nissan Qashqai 1.5 dCi",
+   "make": "Nissan",
+   "model": "Qashqai",
+   "year": 2015,
+   "price_nad": 160000,
+   "stages_nad": [
+    88000,
+    40000,
+    32000
+   ],
+   "specs": [
+    "2015",
+    "Manual",
+    "Diesel",
+    "185,100 km",
+    "Leather seats",
+    "Sat nav"
+   ],
+   "photo": "photos/car-sb-086.jpg",
+   "photos": [
+    "photos/car-sb-086.jpg",
+    "photos/car-sb-086-2.jpg",
+    "photos/car-sb-086-3.jpg",
+    "photos/car-sb-086-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-087",
+   "name": "2015 Kia Sportage 1.7 CRDi",
+   "make": "Kia",
+   "model": "Sportage",
+   "year": 2015,
+   "price_nad": 170000,
+   "stages_nad": [
+    93500,
+    42500,
+    34000
+   ],
+   "specs": [
+    "2015",
+    "Manual",
+    "Diesel",
+    "208,500 km",
+    "Leather seats",
+    "Panoramic roof"
+   ],
+   "photo": "photos/car-sb-087.jpg",
+   "photos": [
+    "photos/car-sb-087.jpg",
+    "photos/car-sb-087-2.jpg",
+    "photos/car-sb-087-3.jpg",
+    "photos/car-sb-087-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-088",
+   "name": "2015 Ford Kuga 2.0 TDCi",
+   "make": "Ford",
+   "model": "Kuga",
+   "year": 2015,
+   "price_nad": 165000,
+   "stages_nad": [
+    90750,
+    41250,
+    33000
+   ],
+   "specs": [
+    "2015",
+    "Manual",
+    "Diesel",
+    "209,200 km",
+    "Service history",
+    "Recently serviced"
+   ],
+   "photo": "photos/car-sb-088.jpg",
+   "photos": [
+    "photos/car-sb-088.jpg",
+    "photos/car-sb-088-2.jpg",
+    "photos/car-sb-088-3.jpg",
+    "photos/car-sb-088-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-089",
+   "name": "2015 Nissan Qashqai 1.5 dCi",
+   "make": "Nissan",
+   "model": "Qashqai",
+   "year": 2015,
+   "price_nad": 170000,
+   "stages_nad": [
+    93500,
+    42500,
+    34000
+   ],
+   "specs": [
+    "2015",
+    "Manual",
+    "Diesel",
+    "152,900 km",
+    "Service history",
+    "2 keys"
+   ],
+   "photo": "photos/car-sb-089.jpg",
+   "photos": [
+    "photos/car-sb-089.jpg",
+    "photos/car-sb-089-2.jpg",
+    "photos/car-sb-089-3.jpg",
+    "photos/car-sb-089-4.jpg"
    ]
   }
  ]
