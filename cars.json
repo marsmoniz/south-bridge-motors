@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "count": 52,
  "cars": [
   {
@@ -268,34 +268,6 @@
     "photos/car-sb-025-2.jpg",
     "photos/car-sb-025-3.jpg",
     "photos/car-sb-025-4.jpg"
-   ]
-  },
-  {
-   "id": "sb-027",
-   "name": "2016 Vauxhall Mokka X 1.6 CDTi Active",
-   "make": "Vauxhall",
-   "model": "Mokka X",
-   "year": 2016,
-   "price_nad": 155000,
-   "stages_nad": [
-    85250,
-    38750,
-    31000
-   ],
-   "specs": [
-    "2016",
-    "Manual",
-    "Diesel",
-    "164,200 km",
-    "Service history",
-    "2 keys"
-   ],
-   "photo": "photos/car-sb-027.jpg",
-   "photos": [
-    "photos/car-sb-027.jpg",
-    "photos/car-sb-027-2.jpg",
-    "photos/car-sb-027-3.jpg",
-    "photos/car-sb-027-4.jpg"
    ]
   },
   {
@@ -860,32 +832,6 @@
    ]
   },
   {
-   "id": "sb-066",
-   "name": "2015 Ford Ranger 2.2",
-   "make": "Ford",
-   "model": "Ranger",
-   "year": 2015,
-   "price_nad": 245000,
-   "stages_nad": [
-    134750,
-    61250,
-    49000
-   ],
-   "specs": [
-    "2015",
-    "Manual",
-    "Diesel",
-    "255,900 km"
-   ],
-   "photo": "photos/car-sb-066.jpg",
-   "photos": [
-    "photos/car-sb-066.jpg",
-    "photos/car-sb-066-2.jpg",
-    "photos/car-sb-066-3.jpg",
-    "photos/car-sb-066-4.jpg"
-   ]
-  },
-  {
    "id": "sb-067",
    "name": "2015 Mitsubishi L200 double cab 2.5 TD",
    "make": "Mitsubishi",
@@ -1402,6 +1348,62 @@
     "photos/car-sb-089-2.jpg",
     "photos/car-sb-089-3.jpg",
     "photos/car-sb-089-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-090",
+   "name": "2015 Kia Sportage 1.7 CRDi",
+   "make": "Kia",
+   "model": "Sportage",
+   "year": 2015,
+   "price_nad": 160000,
+   "stages_nad": [
+    88000,
+    40000,
+    32000
+   ],
+   "specs": [
+    "2015",
+    "Manual",
+    "Diesel",
+    "188,300 km",
+    "2 keys",
+    "Cruise control"
+   ],
+   "photo": "photos/car-sb-090.jpg",
+   "photos": [
+    "photos/car-sb-090.jpg",
+    "photos/car-sb-090-2.jpg",
+    "photos/car-sb-090-3.jpg",
+    "photos/car-sb-090-4.jpg"
+   ]
+  },
+  {
+   "id": "sb-091",
+   "name": "2015 Ford Kuga 2.0 TDCi",
+   "make": "Ford",
+   "model": "Kuga",
+   "year": 2015,
+   "price_nad": 145000,
+   "stages_nad": [
+    79750,
+    36250,
+    29000
+   ],
+   "specs": [
+    "2015",
+    "Manual",
+    "Diesel",
+    "222,100 km",
+    "Euro 6",
+    "Alloy wheels"
+   ],
+   "photo": "photos/car-sb-091.jpg",
+   "photos": [
+    "photos/car-sb-091.jpg",
+    "photos/car-sb-091-2.jpg",
+    "photos/car-sb-091-3.jpg",
+    "photos/car-sb-091-4.jpg"
    ]
   }
  ]
